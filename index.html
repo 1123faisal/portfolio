@@ -1556,12 +1556,17 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     launcher.focus();
   }
 
-  // While the hero's own "Ask My AI Twin" button is on screen, tuck the floating one away
+  // On phones the floating button would sit on top of the hero's own "Ask My AI Twin" button,
+  // so tuck it away while that one is on screen. On larger screens it always shows.
   const heroBtn = document.querySelector('.hero-ctas [data-twin-open]');
+  const phone = window.matchMedia('(max-width: 600px)');
   if (heroBtn && 'IntersectionObserver' in window) {
-    new IntersectionObserver(function (entries) {
-      launcher.classList.toggle('twin-tucked', entries[0].isIntersecting && !panel.classList.contains('open'));
-    }).observe(heroBtn);
+    let heroVisible = false;
+    const update = function () {
+      launcher.classList.toggle('twin-tucked', phone.matches && heroVisible && !panel.classList.contains('open'));
+    };
+    new IntersectionObserver(function (entries) { heroVisible = entries[0].isIntersecting; update(); }).observe(heroBtn);
+    phone.addEventListener('change', update);
   }
 
   launcher.addEventListener('click', function () { panel.classList.contains('open') ? close() : open(); });
