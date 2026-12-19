@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kamrad Finder is a travel companion matching platform built around a core problem: friends and family backing out of trips at the last moment. Instead of…" />
+  <meta name="author" content="Faisal Khan" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d0f14" />
+  <link rel="canonical" href="https://1123faisal.github.io/portfolio/projects/kamrad-finder.html" />
+  <title>Kamrad Finder — Travel Companion Matching Platform — Faisal Khan</title>
+  <style>
+:root{--bg:#0d0f14;--bg-2:#13161d;--card:#1a1e28;--text:#eef0f8;--text-2:#8892a4;--text-3:#7c88a1;--accent:#00d4ff;--border:rgba(255,255,255,.09);--ff-display:'Space Grotesk',system-ui,sans-serif;--ff-body:'Inter',system-ui,sans-serif;--ff-mono:'JetBrains Mono','Courier New',monospace;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--text);font-family:var(--ff-body);line-height:1.75;overflow-x:hidden}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+.skip{position:fixed;top:-60px;left:16px;z-index:100;background:var(--accent);color:var(--bg);font-weight:700;padding:10px 18px;border-radius:8px}
+.skip:focus{top:12px}
+.site-head{background:rgba(13,15,20,.94);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.head-in{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:9px;color:var(--text);font-family:var(--ff-display);font-weight:800;font-size:18px}
+.brand:hover{text-decoration:none;color:var(--accent)}
+.logo{width:32px;height:32px;border-radius:8px;background:linear-gradient(135deg,#00d4ff,#0099cc);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.back{font-family:var(--ff-display);font-size:14px;font-weight:600;white-space:nowrap}
+main{padding:56px 0 72px}
+#content:focus{outline:none}
+.doc h1{font-family:var(--ff-display);font-size:clamp(32px,5vw,46px);font-weight:800;line-height:1.12;letter-spacing:-.5px;margin-bottom:22px}
+.doc h2{font-family:var(--ff-display);font-size:clamp(23px,3.2vw,30px);font-weight:700;line-height:1.2;margin:48px 0 16px;padding-top:26px;border-top:1px solid var(--border);letter-spacing:-.2px}
+.doc h3{font-family:var(--ff-display);font-size:19px;font-weight:700;margin:30px 0 10px;color:var(--text)}
+.doc p{margin:0 0 16px;color:var(--text-2);font-size:15.5px}
+.doc strong{color:var(--text);font-weight:600}
+.doc ul,.doc ol{margin:0 0 20px;padding-left:24px;color:var(--text-2);font-size:15.5px}
+.doc li{margin-bottom:8px}
+.doc li::marker{color:var(--accent)}
+.doc blockquote{background:var(--card);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:16px 20px;margin:0 0 24px}
+.doc blockquote p{margin:0;font-size:14.5px;line-height:1.85;color:var(--text-2)}
+.doc code{font-family:var(--ff-mono);font-size:.88em;background:rgba(0,212,255,.08);border:1px solid rgba(0,212,255,.16);color:var(--accent);padding:1px 5px;border-radius:4px}
+.doc pre{background:var(--bg-2);border:1px solid var(--border);border-radius:12px;padding:18px 20px;overflow-x:auto;margin:0 0 22px}
+.doc pre code{background:none;border:0;color:var(--text);padding:0;font-size:13px;line-height:1.65;white-space:pre}
+.table-wrap{overflow-x:auto;margin:0 0 24px;border:1px solid var(--border);border-radius:12px;background:var(--card)}
+.doc table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+.doc th{text-align:left;font-family:var(--ff-display);font-size:12.5px;letter-spacing:.4px;text-transform:uppercase;color:var(--accent);background:rgba(0,212,255,.06);padding:11px 14px;border-bottom:1px solid var(--border);white-space:nowrap}
+.doc td{padding:10px 14px;border-bottom:1px solid var(--border);color:var(--text-2);vertical-align:top}
+.doc tbody tr:last-child td{border-bottom:0}
+.doc td strong{color:var(--text)}
+.site-foot{border-top:1px solid var(--border);background:var(--bg-2);padding:26px 0;font-size:13.5px;color:var(--text-3)}
+.foot-in{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot-in a{color:var(--text-2)}
+.foot-in a:hover{color:var(--accent)}
+.foot-links{display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:600px){main{padding:36px 0 56px}.head-in{height:58px}.brand{font-size:16px}.doc p,.doc ul,.doc ol{font-size:15px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to main content</a>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="../index.html"><span class="logo" aria-hidden="true">FK</span> Faisal Khan</a>
+    <a class="back" href="../index.html#projects">← All projects</a>
+  </div>
+</header>
+<main id="content" class="wrap" tabindex="-1">
+  <article class="doc">
+<h1>Kamrad Finder — Travel Companion Matching Platform</h1>
+<blockquote><p><strong>Type:</strong> Full-Stack Web Application &nbsp;|&nbsp; <strong>Industry:</strong> Travel &amp; Social Networking<br /> <strong>Live Site:</strong> <a href="https://www.kamradfinder.com/" target="_blank" rel="noopener noreferrer">kamradfinder.com</a> &nbsp;|&nbsp; <strong>Copyright:</strong> 2022–2024</p></blockquote>
+<h2>About Kamrad Finder</h2>
+<p>Kamrad Finder is a <strong>travel companion matching platform</strong> built around a core problem: friends and family backing out of trips at the last moment. Instead of cancelling a planned trip, users subscribe through Kamrad Finder to be matched with like-minded, committed travelers heading to the same destination.</p>
+<blockquote><p><em>&quot;We don't want people to suppress their love for travel. We assist them in their planning by listing popular areas of travel and finding individuals of the same commitment level.&quot;</em> — Kamrad Finder Mission</p></blockquote>
+<p>The product uniquely combines a <strong>destination discovery engine</strong> with a <strong>people-matching algorithm</strong>, turning solo travel disappointments into group adventures.</p>
+<h2>Core Problem Solved</h2>
+<ul><li>Friends/family opt-out at the last minute after a trip is fully planned</li><li>Difficult to find travelers with the same destination interest and commitment level</li><li>Users lose deposits and travel money due to unreliable travel companions</li></ul>
+<h2>How It Works — 3-Step Flow</h2>
+<div class="table-wrap"><table><thead><tr><th>Step</th><th>Description</th></tr></thead><tbody><tr><td><strong>1. Select a Plan</strong></td><td>Choose Standard or Premium membership based on number of trips</td></tr><tr><td><strong>2. Search Destinations</strong></td><td>Browse the curated destination list or search for a specific place</td></tr><tr><td><strong>3. Get Matched</strong></td><td>Receive an account notification when a Kamrad match is found; accept the match or wait for another</td></tr></tbody></table></div>
+<h2>Key Features</h2>
+<h3>🌍 Destination Discovery</h3>
+<ul><li><strong>Search &amp; browse</strong> a curated catalogue of popular global destinations</li><li>Detailed destination pages with travel information, highlights, and tips</li><li>Filter/search functionality to find places of interest</li></ul>
+<p><strong>Destinations catalogue includes:</strong> Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · China · Costa Rica · Denver (Colorado) · Germany · and many more worldwide</p>
+<h3>🤝 Traveler Matching Engine</h3>
+<ul><li>Algorithmic matching of users with the same destination, travel dates, and interests</li><li><strong>Account notifications</strong> when a compatible Kamrad is found</li><li>User controls — choose to connect with a match or wait for a better one</li><li>Privacy protection — personal information is not shared with other Kamrads without consent</li></ul>
+<h3>💳 Subscription Membership Plans</h3>
+<div class="table-wrap"><table><thead><tr><th>Plan</th><th>Price</th><th>Includes</th></tr></thead><tbody><tr><td><strong>Standard</strong></td><td>$30</td><td>1 destination choice · Unlimited matches through travel date · Customer service · New connections</td></tr><tr><td><strong>Premium</strong></td><td>$125</td><td>5 destination choices · Unlimited matches through travel date · Reduced price for 5 trips · Best for avid travelers · New connections</td></tr></tbody></table></div>
+<h3>✅ Why Choose Kamrad Finder</h3>
+<ul><li><strong>Easy Process</strong> — simple sign-up and matching flow</li><li><strong>Cost-Effective</strong> — avoid losing deposits on abandoned trips</li><li><strong>New Friendships</strong> — build lasting connections with fellow travelers</li><li><strong>Supportive Customer Service</strong> — dedicated support throughout the journey</li><li><strong>Fun-Filled Trips</strong> — community-vetted destinations and experiences</li><li><strong>You Control Whom You Talk With</strong> — full user agency over connections</li></ul>
+<h3>👤 User Accounts</h3>
+<ul><li>User registration, login, and profile management</li><li>Account dashboard with match notifications and trip history</li><li>Contact form and support channels (info@kamradfinder.com)</li></ul>
+<h2>Platform Presence</h2>
+<div class="table-wrap"><table><thead><tr><th>Channel</th><th>Link</th></tr></thead><tbody><tr><td><strong>Website</strong></td><td><a href="https://www.kamradfinder.com/" target="_blank" rel="noopener noreferrer">kamradfinder.com</a></td></tr><tr><td><strong>Facebook</strong></td><td><a href="https://www.facebook.com/kamradfinder" target="_blank" rel="noopener noreferrer">facebook.com/kamradfinder</a></td></tr><tr><td><strong>Instagram</strong></td><td><a href="https://www.instagram.com/kamradfinder/" target="_blank" rel="noopener noreferrer">@kamradfinder</a></td></tr><tr><td><strong>Twitter</strong></td><td><a href="https://twitter.com/travelmatching" target="_blank" rel="noopener noreferrer">@travelmatching</a></td></tr><tr><td><strong>LinkedIn</strong></td><td><a href="https://www.linkedin.com/company/kamrad-finder/" target="_blank" rel="noopener noreferrer">Kamrad Finder</a></td></tr></tbody></table></div>
+<h2>Tech Stack</h2>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>Technology</th></tr></thead><tbody><tr><td><strong>Frontend</strong></td><td>Angular (MEAN stack)</td></tr><tr><td><strong>Backend</strong></td><td>Node.js + Express.js</td></tr><tr><td><strong>Database</strong></td><td>MongoDB</td></tr><tr><td><strong>Authentication</strong></td><td>JWT-based user auth</td></tr><tr><td><strong>Language</strong></td><td>TypeScript</td></tr></tbody></table></div>
+<h2>My Role &amp; Contributions</h2>
+<ul><li>Built the <strong>destination discovery module</strong> — searchable and filterable catalogue of global destinations with detailed destination pages covering highlights, travel tips, and imagery.</li><li>Developed the <strong>traveler matching engine</strong> — algorithm pairing users by destination, travel dates, and interests, with real-time account notification delivery on match.</li><li>Implemented the <strong>user control layer</strong> — accept/reject match flow ensuring full user agency over connections without exposing personal information.</li><li>Built the <strong>subscription and membership system</strong> — Standard ($30) and Premium ($125) plan selection, payment integration, and plan management within user accounts.</li><li>Engineered <strong>user authentication</strong> — registration, login, profile management, and account dashboard with match history and notifications.</li><li>Developed the <strong>How It Works</strong> onboarding flow and FAQ module to reduce user drop-off and support self-service understanding of the platform.</li><li>Integrated <strong>social sharing and community</strong> features to drive organic growth across Facebook, Instagram, and Twitter.</li></ul>
+  </article>
+</main>
+<footer class="site-foot">
+  <div class="wrap foot-in">
+    <span>Case study by Faisal Khan · Senior Angular &amp; Frontend Engineer</span>
+    <div class="foot-links">
+      <a href="../index.html">Portfolio</a>
+      <a href="../index.html#contact">Contact</a>
+      <a href="https://github.com/1123faisal" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://in.linkedin.com/in/1123faisal" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

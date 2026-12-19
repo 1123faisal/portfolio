@@ -5,19 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Faisal Khan – Senior Angular &amp; Frontend Engineer with 7+ years building scalable UI systems, NX monorepos, and component design ecosystems." />
   <meta name="keywords" content="Faisal Khan, Angular Developer, Frontend Engineer, Senior Software Engineer, TypeScript, RxJS, NgRx, NX Monorepo, Storybook, Cypress, Tailwind CSS" />
+  <meta name="author" content="Faisal Khan" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d0f14" />
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Faisal Khan Portfolio" />
+  <meta property="og:locale" content="en_IN" />
   <meta property="og:url" content="https://1123faisal.github.io/portfolio/" />
   <meta property="og:title" content="Faisal Khan – Senior Angular &amp; Frontend Engineer | Bhopal, India" />
   <meta property="og:description" content="I build scalable Angular frontends that teams love and users depend on." />
-  <meta property="og:image" content="https://1123faisal.github.io/portfolio/profile.jpg" />
+  <meta property="og:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
   <meta name="twitter:description" content="I build scalable Angular frontends that teams love and users depend on." />
-  <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/profile.jpg" />
+  <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
+  <meta name="twitter:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
   <!-- Canonical -->
   <link rel="canonical" href="https://1123faisal.github.io/portfolio/" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%2300d4ff'/><stop offset='100%25' stop-color='%230099cc'/></linearGradient></defs><rect width='100' height='100' rx='18' fill='url(%23g)'/><text x='50' y='67' font-family='system-ui,sans-serif' font-size='46' font-weight='800' fill='%230d0f14' text-anchor='middle'>FK</text></svg>" />
@@ -32,7 +40,9 @@
     "@type": "Person",
     "name": "Faisal Khan",
     "jobTitle": "Senior Angular & Frontend Engineer",
+    "description": "Senior Angular & Frontend Engineer with 7+ years building scalable UI systems, NX monorepos, and component design ecosystems.",
     "url": "https://1123faisal.github.io/portfolio/",
+    "image": "https://1123faisal.github.io/portfolio/passport-img.jfif",
     "email": "mailto:faisalsistec@gmail.com",
     "telephone": "+919340430696",
     "address": {
@@ -41,6 +51,25 @@
       "addressRegion": "Madhya Pradesh",
       "addressCountry": "IN"
     },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Taazaa Inc"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Sagar Institute of Science & Technology"
+    },
+    "knowsAbout": [
+      "Angular",
+      "TypeScript",
+      "RxJS",
+      "NgRx",
+      "NX Monorepo",
+      "Storybook",
+      "Cypress",
+      "Frontend Architecture"
+    ],
+    "knowsLanguage": ["English", "Hindi", "Urdu"],
     "sameAs": [
       "https://github.com/1123faisal",
       "https://in.linkedin.com/in/1123faisal"
@@ -63,7 +92,7 @@
       --accent-glow-s: rgba(0,212,255,.28);
       --text:          #eef0f8;
       --text-2:        #8892a4;
-      --text-3:        #4e5974;
+      --text-3:        #7c88a1;
       --border:        rgba(255,255,255,.07);
       --border-a:      rgba(0,212,255,.28);
       --grad:          linear-gradient(135deg,#00d4ff 0%,#0099cc 100%);
@@ -101,6 +130,18 @@
        LAYOUT HELPERS
     ═══════════════════════════════════════════════════ */
     .container { max-width:1100px; margin:0 auto; padding:0 24px; position:relative; z-index:1; }
+    .sr-only {
+      position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+      overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+    }
+    .skip-link {
+      position:fixed; top:-60px; left:16px; z-index:400;
+      background:var(--accent); color:var(--bg);
+      font-family:var(--ff-display); font-size:14px; font-weight:700;
+      padding:10px 18px; border-radius:8px; transition:top .2s ease;
+    }
+    .skip-link:focus { top:12px; outline:2px solid var(--bg); outline-offset:2px; }
+    #main:focus { outline:none; }
     .section   { padding:96px 0; }
 
     .sec-label {
@@ -380,7 +421,7 @@
       border-radius:8px; padding:8px 13px;
     }
     .impact-txt { font-family:var(--ff-mono); font-size:11.5px; color:var(--accent); font-weight:500; }
-    .proj-links { display:flex; gap:8px; margin-top:auto; }
+    .proj-links { display:flex; flex-wrap:wrap; gap:8px; margin-top:auto; }
     .proj-lnk {
       font-size:12px; font-weight:600; color:var(--text-2);
       display:inline-flex; align-items:center; gap:6px;
@@ -426,6 +467,7 @@
     .contact-info h3 { font-family:var(--ff-display); font-size:21px; font-weight:700; color:var(--text); margin-bottom:12px; }
     .contact-info p  { font-size:14.5px; color:var(--text-2); line-height:1.75; margin-bottom:28px; }
     .c-links { display:flex; flex-direction:column; gap:12px; }
+    .c-link-row { display:flex; align-items:center; }
     .c-link  { display:flex; align-items:center; gap:12px; font-size:13.5px; color:var(--text-2); transition:var(--t); }
     .c-link:hover { color:var(--accent); }
     .c-ico   {
@@ -483,7 +525,6 @@
       .hero-tag { margin:0 auto 34px; }
       .about-grid  { grid-template-columns:1fr; gap:36px; }
       .proj-grid   { grid-template-columns:1fr; }
-      .testi-grid  { grid-template-columns:1fr; }
       .contact-grid{ grid-template-columns:1fr; gap:36px; }
       .nav-links   { display:none; }
       .nav-burger  { display:flex; }
@@ -594,7 +635,7 @@
       font-family:var(--ff-display); font-size:14.5px; font-weight:700;
       box-shadow:var(--shadow), var(--glow); transition:var(--t);
     }
-    .twin-launcher.twin-tucked { opacity:0; pointer-events:none; transform:translateY(12px); }
+    .twin-launcher.twin-tucked { opacity:0; visibility:hidden; pointer-events:none; transform:translateY(12px); }
     .twin-launcher:hover { transform:translateY(-2px); box-shadow:var(--shadow), 0 0 40px rgba(0,212,255,.35); }
     .twin-launcher:focus-visible, .twin-panel-close:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
     .twin-launcher .twin-dot { width:8px; height:8px; border-radius:50%; background:#0d0f14; opacity:.75; }
@@ -629,6 +670,8 @@
 </head>
 
 <body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
 
 <!-- NOSCRIPT: ensure all content visible without JS -->
 <noscript>
@@ -668,7 +711,7 @@
         <li><a href="#contact">Contact</a></li>
         <li><a href="faisal_khan_resume.pdf" download class="nav-cta">↓ Resume</a></li>
       </ul>
-      <button class="nav-burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="mobMenu">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -683,6 +726,8 @@
   <a href="#contact">Contact</a>
   <a href="faisal_khan_resume.pdf" download style="color:var(--accent);margin-top:6px;">↓ Download Resume</a>
 </nav>
+
+<main id="main" tabindex="-1">
 
 <!-- ══════════════════════════════════════════════════════
      HERO
@@ -703,9 +748,10 @@
           <span class="ln">Khan</span>
         </h1>
 
-        <div class="hero-tw" aria-live="polite">
-          <span class="tw-prefix">//</span>
-          <span id="tw-text"></span><span class="tw-cursor" aria-hidden="true"></span>
+        <div class="hero-tw">
+          <span class="tw-prefix" aria-hidden="true">//</span>
+          <span class="sr-only">Senior Frontend Engineer, Angular Specialist, UI Architecture Expert, NX Monorepo Architect</span>
+          <span id="tw-text" aria-hidden="true"></span><span class="tw-cursor" aria-hidden="true"></span>
         </div>
 
         <p class="hero-tag">
@@ -722,10 +768,10 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Resume
           </a>
-          <a href="#" class="btn-s" data-twin-open>
+          <button type="button" class="btn-s" data-twin-open aria-controls="twin-panel" aria-expanded="false">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
             Ask My AI Twin
-          </a>
+          </button>
         </div>
 
         <div class="hero-soc">
@@ -745,7 +791,7 @@
       <div class="hero-photo-wrap">
         <div class="hero-ring">
           <div class="hero-ring-in">
-            <img src="passport-img.jfif" alt="Faisal Khan" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <img src="passport-img.jfif" alt="Faisal Khan" width="800" height="800" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <span class="hero-initials" style="display:none;">FK</span>
           </div>
         </div>
@@ -832,7 +878,7 @@
           <span class="cat-title">Angular &amp; Core — Primary Expertise</span>
         </div>
         <div class="pills">
-          <span class="pill core" data-tip="7 years · Primary expertise">Angular v8–v19</span>
+          <span class="pill core" data-tip="7 years · Primary expertise">Angular v8–v21</span>
           <span class="pill core" data-tip="5+ years · Used daily">TypeScript</span>
           <span class="pill core" data-tip="4+ years · Reactive streams & async">RxJS</span>
           <span class="pill core" data-tip="3+ years · NgRx store, effects, selectors">NgRx</span>
@@ -936,6 +982,10 @@
           <span class="impact-txt">40+ NgRx slices · 12 surgical specialties · v2.2.29</span>
         </div>
         <div class="proj-links">
+          <a href="projects/forsite.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://forsite.fortecmedical.com/PortalApp/#/login" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Live Portal
@@ -967,6 +1017,10 @@
           <span class="impact-txt">500+ luxury vehicles · 50+ brands · 4.9★ avg rating</span>
         </div>
         <div class="proj-links">
+          <a href="projects/caidrive.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://caidrive.com/" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Live Site
@@ -994,6 +1048,10 @@
           <span class="impact-txt">Interoperable health ecosystem · providers, labs &amp; pharmacies</span>
         </div>
         <div class="proj-links">
+          <a href="projects/health-safe-today.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://www.healthsafetoday.com/" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Live Site
@@ -1021,6 +1079,10 @@
           <span class="impact-txt">Standard $30 · Premium $125 · global destination matching</span>
         </div>
         <div class="proj-links">
+          <a href="projects/kamrad-finder.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://www.kamradfinder.com/" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Live Site
@@ -1048,6 +1110,10 @@
           <span class="impact-txt">90+ local merchant deals · 100% trackable campaigns</span>
         </div>
         <div class="proj-links">
+          <a href="projects/localdeals.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://localdealsfundraising.com/" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Live Site
@@ -1076,6 +1142,10 @@
           <span class="impact-txt">Sole FE engineer · 7 roles · 18 shared components · published Nx lib</span>
         </div>
         <div class="proj-links">
+          <a href="projects/marblelife.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://marblelifeproducts.com" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Brand Site
@@ -1103,6 +1173,10 @@
           <span class="impact-txt">Germany &amp; Australia roadmap · Guruji AI chatbot · Android app</span>
         </div>
         <div class="proj-links">
+          <a href="projects/nikshala.html" class="proj-lnk">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            Case Study
+          </a>
           <a href="https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20" target="_blank" rel="noopener" class="proj-lnk">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
             Play Store
@@ -1225,10 +1299,13 @@
         <h3 style="font-family:var(--ff-display);font-size:20px;font-weight:700;color:var(--text);margin-bottom:12px;">🟢 Open to Opportunities</h3>
         <p style="font-size:14.5px;color:var(--text-2);line-height:1.75;margin-bottom:28px;">Whether it's a full-time senior Angular role, a contract engagement, or a technical conversation — I'm always happy to connect with the right teams and fellow engineers.</p>
         <div class="c-links">
-          <a href="mailto:faisalsistec@gmail.com" class="c-link">
-            <span class="c-ico">✉</span> faisalsistec@gmail.com
+          <div class="c-link-row">
+            <a href="mailto:faisalsistec@gmail.com" class="c-link">
+              <span class="c-ico">✉</span> faisalsistec@gmail.com
+            </a>
             <button id="copy-email" class="copy-btn" type="button" aria-label="Copy email address">Copy</button>
-          </a>
+            <span id="copy-status" class="sr-only" role="status"></span>
+          </div>
           <a href="https://in.linkedin.com/in/1123faisal" target="_blank" rel="noopener" class="c-link">
             <span class="c-ico" style="font-size:11px;font-weight:800;">in</span> linkedin.com/in/1123faisal
           </a>
@@ -1280,6 +1357,8 @@
     </div>
   </div>
 </section>
+
+</main>
 
 <!-- ══════════════════════════════════════════════════════
      FOOTER
@@ -1395,20 +1474,27 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const btn  = document.getElementById('burger');
   const menu = document.getElementById('mobMenu');
   const [s0,s1,s2] = btn.querySelectorAll('span');
-  function close(){
-    menu.classList.remove('open');
-    btn.setAttribute('aria-expanded','false');
-    s0.style.transform=s2.style.transform='';
-    s1.style.opacity='1';
-  }
-  btn.addEventListener('click',()=>{
-    const open = menu.classList.toggle('open');
-    btn.setAttribute('aria-expanded', open);
+  const links = Array.from(menu.querySelectorAll('a'));
+  function setOpen(open){
+    menu.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     s0.style.transform = open ? 'rotate(45deg) translate(5px,5px)' : '';
     s1.style.opacity   = open ? '0' : '1';
     s2.style.transform = open ? 'rotate(-45deg) translate(5px,-5px)' : '';
+    if (open && links[0]) links[0].focus();
+  }
+  btn.addEventListener('click',()=> setOpen(!menu.classList.contains('open')));
+  links.forEach(a=>a.addEventListener('click',()=> setOpen(false)));
+  document.addEventListener('keydown', e=>{
+    if (e.key === 'Escape' && menu.classList.contains('open')) {
+      setOpen(false);
+      btn.focus();
+    }
   });
-  menu.querySelectorAll('a').forEach(a=>a.addEventListener('click', close));
+  document.addEventListener('focusin', e=>{
+    if (menu.classList.contains('open') && !menu.contains(e.target) && !btn.contains(e.target)) setOpen(false);
+  });
 }());
 
 
@@ -1449,8 +1535,9 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 (function(){
   const btn = document.getElementById('copy-email');
   if (!btn) return;
-  btn.addEventListener('click', async e=>{
-    e.preventDefault();
+  const status = document.getElementById('copy-status');
+  let copyTimer;
+  btn.addEventListener('click', async ()=>{
     try {
       await navigator.clipboard.writeText('faisalsistec@gmail.com');
     } catch {
@@ -1463,7 +1550,13 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     }
     btn.textContent = '✓ Copied!';
     btn.classList.add('copied');
-    setTimeout(()=>{ btn.textContent = 'Copy'; btn.classList.remove('copied'); }, 2200);
+    if (status) status.textContent = 'Email address copied to clipboard';
+    clearTimeout(copyTimer);
+    copyTimer = setTimeout(()=>{
+      btn.textContent = 'Copy';
+      btn.classList.remove('copied');
+      if (status) status.textContent = '';
+    }, 2200);
   });
 }());
 
@@ -1531,12 +1624,21 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const TWIN_URL = 'https://ai-twin-chat.onrender.com/';
   const panel = document.getElementById('twin-panel');
   const launcher = document.getElementById('twin-launcher');
+  const closeBtn = document.getElementById('twin-close');
+  const triggers = Array.from(document.querySelectorAll('[data-twin-open]'));
+  let lastFocus = null;
+
+  function setExpanded(open) {
+    launcher.setAttribute('aria-expanded', String(open));
+    triggers.forEach(function (el) { el.setAttribute('aria-expanded', String(open)); });
+  }
 
   // Render's free tier sleeps after 15 idle minutes and takes 30-60s to wake.
   // Wake it as soon as the portfolio loads, so the twin is ready by the time someone clicks.
   fetch(TWIN_URL, { mode: 'no-cors' }).catch(function () {});
 
-  function open() {
+  function open(trigger) {
+    lastFocus = trigger || document.activeElement;
     if (!panel.querySelector('iframe')) {   // load the chat only when it's first opened
       const frame = document.createElement('iframe');
       frame.src = TWIN_URL + '?embed=1&__theme=dark';
@@ -1547,13 +1649,16 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     panel.classList.add('open');
     launcher.classList.remove('twin-tucked');
     document.body.classList.add('twin-open');
-    launcher.setAttribute('aria-expanded', 'true');
+    setExpanded(true);
+    closeBtn.focus();
   }
   function close() {
     panel.classList.remove('open');
     document.body.classList.remove('twin-open');
-    launcher.setAttribute('aria-expanded', 'false');
-    launcher.focus();
+    setExpanded(false);
+    const target = (lastFocus && document.contains(lastFocus)) ? lastFocus : launcher;
+    target.focus();
+    lastFocus = null;
   }
 
   // On phones the floating button would sit on top of the hero's own "Ask My AI Twin" button,
@@ -1569,11 +1674,13 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     phone.addEventListener('change', update);
   }
 
-  launcher.addEventListener('click', function () { panel.classList.contains('open') ? close() : open(); });
-  document.getElementById('twin-close').addEventListener('click', close);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel.classList.contains('open')) close(); });
-  document.querySelectorAll('[data-twin-open]').forEach(function (el) {
-    el.addEventListener('click', function (e) { e.preventDefault(); open(); });
+  launcher.addEventListener('click', function () { panel.classList.contains('open') ? close() : open(launcher); });
+  closeBtn.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && panel.classList.contains('open')) close();
+  });
+  triggers.forEach(function (el) {
+    el.addEventListener('click', function (e) { e.preventDefault(); open(el); });
   });
 }());
 </script>
