@@ -723,6 +723,7 @@
     }
     .twin-panel-close:hover { color:var(--accent); background:var(--accent-glow); }
     .twin-panel iframe { flex:1; width:100%; border:0; background:#0d0d10; }
+    [data-theme="light"] .twin-panel iframe { background:#f4f4f6; }
     @media (max-width: 600px) {
       /* Hidden until JS shows it, so it never covers the hero buttons on first paint. */
       .twin-launcher { right:16px; bottom:16px; padding:12px 16px; opacity:0; visibility:hidden; pointer-events:none; transform:translateY(12px); }
@@ -1775,11 +1776,21 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   // Wake it as soon as the portfolio loads, so the twin is ready by the time someone clicks.
   fetch(TWIN_URL, { mode: 'no-cors' }).catch(function () {});
 
+  // Match the chat's theme to the site theme (the chat reads Gradio's __theme param).
+  function twinSrc() {
+    var light = document.documentElement.getAttribute('data-theme') === 'light';
+    return TWIN_URL + '?embed=1&__theme=' + (light ? 'light' : 'dark');
+  }
+  new MutationObserver(function () {
+    var frame = panel.querySelector('iframe');
+    if (frame) frame.src = twinSrc();
+  }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
   function open(trigger) {
     lastFocus = trigger || document.activeElement;
     if (!panel.querySelector('iframe')) {   // load the chat only when it's first opened
       const frame = document.createElement('iframe');
-      frame.src = TWIN_URL + '?embed=1&__theme=dark';
+      frame.src = twinSrc();
       frame.title = "Faisal's AI twin";
       frame.allow = 'clipboard-write';
       // The chat app focuses its input when it loads. Move focus back once so Escape
