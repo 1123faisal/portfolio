@@ -20,8 +20,8 @@
 - 🏢 **Senior Software Engineer** at **Taazaa Inc**, Noida *(March 2024 – Present)*
 - ⚡ **7+ years** building high-performance web apps with Angular & TypeScript
 - 🏗️ Specialist in **NX Monorepos**, **NgRx state management**, and **design systems**
-- 🎨 Built a Storybook-driven component library adopted across **3 product teams**, cutting QA UI bugs by ~50%
-- 🧪 Took Cypress E2E coverage from **0% → 70%** on a large-scale frontend
+- 🎨 Built a Storybook-driven component library adopted across **3 product teams**, cutting UI inconsistency issues by ~50% in QA cycles
+- 🧪 Introduced Cypress E2E test coverage from **0% → 70%** on critical user flows
 - 👥 Mentored **4 junior developers**, 2 of whom received promotions within the year
 - 🗣️ Love running internal tech talks, code reviews, and lifting the whole team's quality bar
 
@@ -33,7 +33,7 @@
 
 | ⏳ Experience | 🚀 Projects | 🏢 Enterprise Apps | 👥 Teams Led |
 |:---:|:---:|:---:|:---:|
-| **7+ Years** | **20+ Delivered** | **5 Applications** | **3 Mentored** |
+| **7+ Years** | **20+ Delivered** | **5 Applications** | **3** |
 
 </div>
 
@@ -43,7 +43,7 @@
 
 **⚡ Angular & Core — Primary Expertise**
 
-![Angular](https://img.shields.io/badge/Angular_v8–v19-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_v8–v21-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=redux&logoColor=white)
@@ -56,6 +56,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES2022+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **🔧 Tooling & Quality**
@@ -64,6 +65,8 @@
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 
@@ -82,63 +85,80 @@
 ### 🏥 ForSite — ForTec Medical
 > Large-scale Angular 21 SPA for a US surgical technology provider mobilising 1,350+ devices across 12 surgical specialties. Dual portals for internal ops (scheduling, billing, inventory, HR, sales) and customer-facing partner scheduling. Architected 40+ NgRx feature slices, Signal-first standalone components, SignalR real-time notifications, domain-driven API layer, dark mode, and i18n — all under strict TypeScript 5 with zero NgModules.
 
-`Angular 21` `NgRx` `Signals` `SignalR` `TypeScript 5` `NX` `Storybook` `Cypress` · 🏥 *1,350+ devices · 12 specialties · 35+ years*
+`Angular 21` `NgRx 20` `Signals` `SignalR` `TypeScript 5` `NX` `.NET API` `Storybook` `Cypress` · 🏥 *1,350+ devices · 12 specialties · 35+ years · v2.2.29*
 
-[→ Live Portal](https://forsite.fortecmedical.com/PortalApp/#/login)
+[→ Live Portal](https://forsite.fortecmedical.com/PortalApp/#/login) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/forsite.html)
 
 ---
 
 ### 🚗 CaiDrive — Luxury Car Rental Platform
-> Premium Dubai-based platform for renting 500+ luxury & hypercars (Ferrari, Lamborghini, Rolls-Royce, Bugatti, Pagani). Built ⌘K global vehicle search, brand filtering, per-vehicle spec & review pages, OAuth SSO, booking management, secure payments, admin dashboard, lifestyle membership module, and chauffeur rides. 4.9/5 rating by thousands of customers.
+> Premium Dubai-based platform for renting 500+ luxury & hypercars (Ferrari, Lamborghini, Rolls-Royce, Bugatti, Pagani). Built ⌘K global vehicle search, brand filtering, per-vehicle spec & review pages, OAuth SSO, booking management, secure payments, admin dashboard, lifestyle membership module, and chauffeur rides. 4.9/5 average customer rating.
 
-`Angular` `TypeScript` `OAuth 2.0` `REST API` `Admin Dashboard` · 🚗 *500+ vehicles · 50+ brands · 4.9/5 rating*
+`Angular` `TypeScript` `Node.js` `Express.js` `MongoDB` `OAuth 2.0` `REST API` `Admin Dashboard` · 🚗 *500+ vehicles · 50+ brands · 4.9/5 rating*
 
-[→ Live Site](https://caidrive.com/)
+[→ Live Site](https://caidrive.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/caidrive.html)
 
 ---
 
 ### 🩺 Health Safe Today
 > Mobile-first digital health wallet for Indian patients to store and access all health records on their phones. Developed and maintained RESTful APIs and database layer, integrating with providers, labs, and pharmacies into a single interoperable ecosystem. Improved care coordination and digitised health records at scale across India.
 
-`Node.js` `Express` `MongoDB` `REST API` `Mobile-first` · 🩺 *Interoperable health platform · India-wide*
+`Node.js` `Express` `MongoDB` `REST API` `Angular` `Mobile-first` · 🩺 *Interoperable health platform · India-wide*
 
-[→ Live Site](https://www.healthsafetoday.com/)
+[→ Live Site](https://www.healthsafetoday.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/health-safe-today.html)
 
 ---
 
 ### 🌍 Kamrad Finder — Travel Companion Matching
-> Travel companion matching platform solving last-minute bail-outs: algorithmically matches subscribers with committed travelers heading to the same destination. Built 3-step matching flow, curated global destination catalogue, and user privacy controls.
+> Travel companion matching platform solving last-minute bail-outs: algorithmically matches subscribers with committed travelers heading to the same destination. Built 3-step matching flow, curated global destination catalogue, and user privacy controls. Standard ($30) and Premium ($125) plans.
 
-`Angular` `TypeScript` `Node.js` `Travel Matching` · 🌍 *Global reach · Subscription plans*
+`Angular` `TypeScript` `Node.js` `Express.js` `MongoDB` `Travel Matching` · 🌍 *Global reach · Standard $30 · Premium $125*
 
-[→ Live Site](https://www.kamradfinder.com/)
+[→ Live Site](https://www.kamradfinder.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/kamrad-finder.html)
 
 ---
 
 ### 💸 Local Deals Fundraising
 > Digital fundraising platform replacing door-to-door sales for schools, sports teams, and clubs. Built live campaign tracking dashboard, branded seller pages, coupon redemption, merchant portal, and yearly renewal engine. App features 90+ local merchant offers.
 
-`Angular` `TypeScript` `Mobile App` `Fundraising` · 💸 *90+ local offers · Real-time tracking*
+`Angular` `TypeScript` `Node.js` `Express.js` `MongoDB` `Google Maps` `Mobile App` `Fundraising` · 💸 *90+ local offers · Real-time tracking*
 
-[→ Live Site](https://localdealsfundraising.com/)
+[→ Live Site](https://localdealsfundraising.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/localdeals.html)
 
 ---
 
 ### 🏢 MARBLELIFE® Franchise Portal
 > Sole frontend engineer for an internal operations SPA serving the MARBLELIFE® nationwide franchise network. Built on Angular 18 (standalone, Signals-only, zero NgRx/BehaviorSubject) with Nx 19 monorepo. Centralises photo uploads, CRM, payroll, analytics, and a publishable drag-and-drop library with Storybook coverage; deployed via Docker/nginx.
 
-`Angular 18` `NX 19` `Signals` `Storybook` `Docker` · 🏢 *US-wide franchise · 7 role levels · 18 shared components*
+`Angular 18` `NX 19` `Signals` `Storybook` `Cypress` `Docker` · 🏢 *US-wide franchise · 7 role levels · 18 shared components*
 
-[→ Live Site](https://marblelifeproducts.com)
+[→ Brand Site](https://marblelifeproducts.com) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/marblelife.html)
 
 ---
 
 ### 🎓 Nikshala — Study Abroad Platform
 > One-stop study-abroad guidance platform for Indian students targeting Germany, Australia & beyond. Step-by-step admission & visa roadmap, personalised university shortlisting, SOP guides, expert courses, and progress tracking. Integrated Guruji — an AI-powered chatbot for instant guidance; also published as an Android app.
 
-`Angular` `TypeScript` `AI Chatbot` `Mobile App` `EdTech` · 🎓 *Germany/Australia focus · Android app*
+`Angular` `TypeScript` `Node.js` `Express.js` `MongoDB` `AI Chatbot` `Mobile App` `EdTech` · 🎓 *Germany/Australia focus · Android app*
 
-[→ Play Store](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20)
+[→ Website](https://nikshala.com/) · [→ Play Store](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/nikshala.html)
+
+---
+
+## 📚 Case Studies
+
+Full write-ups for each featured project are linked from the project cards on the [portfolio site](https://1123faisal.github.io/portfolio/#projects).
+
+The source text lives in `_src/projects/*.md`. GitHub Pages does not publish this folder, so the raw Markdown does not compete with the HTML pages. After editing a `.md` file, rebuild the HTML pages with:
+
+```bash
+node scripts/build-projects.js
+```
+
+## 🎓 Education
+
+**Bachelor of Technology — Information Technology**  
+Sagar Institute of Science & Technology, Bhopal · 2019
 
 ## 💼 Work Experience
 
@@ -159,7 +179,8 @@
 📬 **Open to senior Angular roles, contract engagements & technical conversations**
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
-[![Resume](https://img.shields.io/badge/Download_Resume-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf)
+[![Resume](https://img.shields.io/badge/Download_Resume-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf) &nbsp;
+[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-1a4f9c?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html)
 
 *Built with ❤️ from Bhopal, India · 2026*
 
