@@ -11,6 +11,8 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 | `index.html` | Portfolio website with light and dark themes (main page) |
 | `faisal_khan_resume.html` | Print-optimized, single-page resume |
 | `faisal_khan_resume.pdf` | PDF download version of the resume (regenerate from the HTML after edits) |
+| `Faisal_Khan_Resume_Frontend.docx` | Frontend-focused DOCX resume (Angular & Frontend Engineer), linked in the footer |
+| `Faisal_Khan_Resume_FullStack.docx` | Full-Stack (MEAN) DOCX resume, linked in the footer |
 | `passport-img.jfif` | Profile photo asset |
 | `og-image.png` | 1200x630 social preview image (Open Graph / Twitter) |
 | `linkedin-Profile.pdf` | LinkedIn profile export |
