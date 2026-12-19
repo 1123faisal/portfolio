@@ -1,7 +1,7 @@
 # Project Guidelines
 
 ## Project Overview
-Personal resume and portfolio site for Faisal Khan — Senior Angular & Frontend Engineer.
+Personal resume and portfolio site for Faisal Khan — Senior Full-Stack Engineer (Angular + Node.js/MEAN).
 Static HTML/CSS/JS only. No build tools, no npm, no frameworks, no JavaScript bundlers.
 Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 

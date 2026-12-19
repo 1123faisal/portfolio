@@ -283,13 +283,13 @@ function page(title, desc, bodyHtml, canonical) {
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
+  <meta property="og:image:alt" content="Faisal Khan – Senior Full-Stack Engineer (Angular + Node.js/MEAN)" />
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(fullTitle)}" />
   <meta name="twitter:description" content="${esc(desc)}" />
   <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
-  <meta name="twitter:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
+  <meta name="twitter:image:alt" content="Faisal Khan – Senior Full-Stack Engineer (Angular + Node.js/MEAN)" />
   <!-- Canonical -->
   <link rel="canonical" href="${canonical}" />
   <title>${esc(fullTitle)}</title>
@@ -324,7 +324,7 @@ ${bodyHtml}
 </main>
 <footer class="site-foot">
   <div class="wrap foot-in">
-    <span>Case study by Faisal Khan · Senior Angular &amp; Frontend Engineer</span>
+    <span>Case study by Faisal Khan · Senior Full-Stack Engineer (Angular + Node.js/MEAN)</span>
     <div class="foot-links">
       <a href="../index.html">Portfolio</a>
       <a href="../index.html#contact">Contact</a>

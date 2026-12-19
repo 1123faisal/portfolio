@@ -2,10 +2,10 @@
 
 # Hi, I'm Faisal Khan 👋
 
-### Senior Angular & Frontend Engineer · Bhopal, India 🇮🇳
+### Senior Full-Stack Engineer (Angular + Node.js/MEAN) · Bhopal, India 🇮🇳
 
-*I build scalable Angular frontends that teams love and users depend on —*  
-*from monorepo architecture decisions to pixel-perfect delivery.*
+*I build scalable full-stack apps (Angular + Node.js/MEAN) that teams love and users depend on —*  
+*from monorepo architecture decisions to API design and pixel-perfect delivery.*
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1123faisal-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://in.linkedin.com/in/1123faisal)
@@ -85,13 +85,13 @@
 
 **🧱 Backend**
 
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
 **🕰️ Earlier Stack (2019–2022)**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
@@ -198,7 +198,7 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 
 <div align="center">
 
-📬 **Open to senior Angular roles, contract engagements & technical conversations**
+📬 **Open to senior full-stack roles, contract engagements & technical conversations**
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
 [![Resume](https://img.shields.io/badge/Download_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume.docx)
