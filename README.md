@@ -48,6 +48,9 @@
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=redux&logoColor=white)
 ![Angular Material](https://img.shields.io/badge/Angular_Material-009688?style=flat-square&logo=angular&logoColor=white)
+![Reactive Forms](https://img.shields.io/badge/Reactive_Forms-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Lazy Loading](https://img.shields.io/badge/Lazy_Loading-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Route Guards](https://img.shields.io/badge/Route_Guards-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Signals](https://img.shields.io/badge/Signals_(v17+)-DD0031?style=flat-square&logo=angular&logoColor=white)
 
 **🎨 UI & Styling**
@@ -72,11 +75,16 @@
 
 **📦 Also Familiar With**
 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat-square&logo=svelte&logoColor=white)
+![React](https://img.shields.io/badge/React_(working_knowledge)-61DAFB?style=flat-square&logo=react&logoColor=black)
+![SvelteKit](https://img.shields.io/badge/SvelteKit_(working_knowledge)-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**🕰️ Earlier Stack (2019–2022)**
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ---
 
@@ -155,6 +163,12 @@ The source text lives in `_src/projects/*.md`. GitHub Pages does not publish thi
 node scripts/build-projects.js
 ```
 
+## 🖥️ Portfolio Site & Resume
+
+- **Light and dark themes** — the toggle in the header switches the theme. The first visit follows the device setting, and the chosen theme is saved. Case study pages use the same themes.
+- **Inter font** — the portfolio, case studies and resume all use Inter.
+- **Teal resume** — the HTML resume and PDF use the teal accent `#00728f` and dark teal headings `#005a73`.
+
 ## 🎓 Education
 
 **Bachelor of Technology — Information Technology**  
@@ -179,8 +193,8 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 📬 **Open to senior Angular roles, contract engagements & technical conversations**
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
-[![Resume](https://img.shields.io/badge/Download_Resume-PDF-FF6B6B?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf) &nbsp;
-[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-1a4f9c?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html)
+[![Resume](https://img.shields.io/badge/Download_Resume-PDF-00728f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf) &nbsp;
+[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-00728f?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html)
 
 *Built with ❤️ from Bhopal, India · 2026*
 
