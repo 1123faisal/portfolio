@@ -9,10 +9,7 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 | File | Purpose |
 |------|---------|
 | `index.html` | Portfolio website with light and dark themes (main page) |
-| `faisal_khan_resume.html` | Print-optimized, single-page resume |
-| `faisal_khan_resume.pdf` | PDF download version of the resume (regenerate from the HTML after edits) |
-| `Faisal_Khan_Resume_Frontend.docx` | Frontend-focused DOCX resume (Angular & Frontend Engineer), linked in the footer |
-| `Faisal_Khan_Resume_FullStack.docx` | Full-Stack (MEAN) DOCX resume, linked in the footer |
+| `Faisal_Khan_Resume.docx` | Combined resume (Frontend + Full-Stack / MEAN) in DOCX, linked in the footer |
 | `passport-img.jfif` | Profile photo asset |
 | `og-image.png` | 1200x630 social preview image (Open Graph / Twitter) |
 | `linkedin-Profile.pdf` | LinkedIn profile export |
@@ -23,12 +20,10 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 
 ## Design Conventions
 
-### Resume (`faisal_khan_resume.html`)
-- Accent color: `#00728f` (teal), heading color: `#005a73` (dark teal)
-- Fonts via Google Fonts: Inter only, with `system-ui` fallback
-- Page width: `860px`, padding: `44px 52px`
-- All styles are inline in `<style>` inside `<head>` — no external CSS files
-- Print-first layout; avoid changes that break `@media print`
+### Resume (`Faisal_Khan_Resume.docx`)
+- One combined DOCX that includes both the Frontend and Full-Stack (MEAN) content
+- Heading color: `#1A2B4C` (navy), contact text: `#555555` (grey)
+- Do not add other resume files (HTML, PDF, or split DOCX); the site links only this file
 
 ### Portfolio (`index.html`)
 - Light and dark themes via CSS custom properties: dark values in `:root`, light values in `[data-theme="light"]`
@@ -47,5 +42,4 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 - Do not nest interactive elements (for example, a `<button>` inside an `<a>`)
 - Do not put `aria-live` on content that changes very often (for example, the typewriter text)
 - Preserve existing `<meta>` SEO tags and structured data when editing content
-- When updating skills or experience, mirror relevant changes across `index.html`, `faisal_khan_resume.html`, `README.md` and the matching `_src/projects/*.md` file
-- After editing `faisal_khan_resume.html`, regenerate `faisal_khan_resume.pdf` from it
+- When updating skills or experience, mirror relevant changes across `index.html`, `Faisal_Khan_Resume.docx`, `README.md` and the matching `_src/projects/*.md` file

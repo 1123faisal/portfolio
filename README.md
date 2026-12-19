@@ -43,7 +43,7 @@
 
 **⚡ Angular & Core — Primary Expertise**
 
-![Angular](https://img.shields.io/badge/Angular_v8–v21-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_17–19-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=redux&logoColor=white)
@@ -83,11 +83,14 @@
 ![SvelteKit](https://img.shields.io/badge/SvelteKit_(working_knowledge)-FF3E00?style=flat-square&logo=svelte&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
+**🧱 Backend**
+
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+
 **🕰️ Earlier Stack (2019–2022)**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -171,9 +174,8 @@ node scripts/build-projects.js
 ## 🖥️ Portfolio Site & Resume
 
 - **Light and dark themes** — the toggle in the header switches the theme. The first visit follows the device setting, and the chosen theme is saved. Case study pages use the same themes.
-- **Inter font** — the portfolio, case studies and resume all use Inter.
-- **Teal resume** — the HTML resume and PDF use the teal accent `#00728f` and dark teal headings `#005a73`.
-- **Two DOCX resumes** — a Frontend version (`Faisal_Khan_Resume_Frontend.docx`) and a Full-Stack (MEAN) version (`Faisal_Khan_Resume_FullStack.docx`). Both are linked in the site footer.
+- **Inter font** — the portfolio and case studies use Inter.
+- **One DOCX resume** — `Faisal_Khan_Resume.docx` combines the Frontend and Full-Stack (MEAN) content. It is linked in the site footer.
 
 ## 🎓 Education
 
@@ -188,7 +190,7 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 | May 2022 – Feb 2024 | 🖥️ **WebMobril Technologies**, Noida | Senior Web Developer |
 | Mar 2020 – Apr 2022 | 🔧 **Benchwork Technologies**, Noida | Full Stack Web Developer |
 | Oct 2019 – Feb 2020 | 💡 **Plebiscite IT Services**, Noida | Angular Developer |
-| Jan 2019 – Sep 2019 | 🌱 **MSS Infotech**, Noida | Web Developer |
+| Jan 2019 – Sep 2019 | 🌱 **MSS Infotech**, Bhopal | Web Developer |
 
 ---
 
@@ -199,10 +201,7 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 📬 **Open to senior Angular roles, contract engagements & technical conversations**
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
-[![Resume](https://img.shields.io/badge/Download_Resume-PDF-00728f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf) &nbsp;
-[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-00728f?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html) &nbsp;
-[![Frontend Resume](https://img.shields.io/badge/Frontend_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume_Frontend.docx) &nbsp;
-[![Full-Stack Resume](https://img.shields.io/badge/Full--Stack_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume_FullStack.docx)
+[![Resume](https://img.shields.io/badge/Download_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume.docx)
 
 *Built with ❤️ from Bhopal, India · 2026*
 
