@@ -250,6 +250,25 @@ function page(title, desc, bodyHtml, canonical) {
   <meta name="author" content="Faisal Khan" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0d0f14" />
+  <!-- Open Graph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Faisal Khan Portfolio" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content="${canonical}" />
+  <meta property="og:title" content="${esc(fullTitle)}" />
+  <meta property="og:description" content="${esc(desc)}" />
+  <meta property="og:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="${esc(fullTitle)}" />
+  <meta name="twitter:description" content="${esc(desc)}" />
+  <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
+  <meta name="twitter:image:alt" content="Faisal Khan – Senior Angular &amp; Frontend Engineer" />
+  <!-- Canonical -->
   <link rel="canonical" href="${canonical}" />
   <title>${esc(fullTitle)}</title>
   <style>${CSS}</style>
