@@ -1,4 +1,4 @@
-# Nikshala — Study Abroad Guidance Platform for Indian Students
+# Nikshala — Study Abroad Guidance Platform
 
 > **Type:** Full-Stack Web Application + Mobile App &nbsp;|&nbsp; **Industry:** EdTech / Study Abroad Consultancy  
 > **Play Store:** [Nikshala Germany](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20) &nbsp;|&nbsp; **Website:** [nikshala.com](https://nikshala.com/) &nbsp;|&nbsp; **Category:** Education  
