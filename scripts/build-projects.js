@@ -302,13 +302,45 @@ ${bodyHtml}
 `;
 }
 
+const BASE = 'https://1123faisal.github.io/portfolio/';
+const today = new Date().toISOString().slice(0, 10);
+
+const changed = [];
+
 for (const [src, outName, fallbackTitle] of PAGES) {
   const md = fs.readFileSync(path.join(SRC, src), 'utf8');
   const title = metaTitle(md, fallbackTitle || src.replace(/\.md$/, ''));
   let body = mdToHtml(md);
   if (!/<h1>/.test(body)) body = '<h1>' + esc(title) + '</h1>\n' + body;
   const desc = metaDescription(md);
-  const canonical = 'https://1123faisal.github.io/portfolio/projects/' + outName;
-  fs.writeFileSync(path.join(OUT, outName), page(title, desc, body, canonical), 'utf8');
-  console.log(outName + ' <- ' + src + ' | ' + title);
+  const canonical = BASE + 'projects/' + outName;
+  const html = page(title, desc, body, canonical);
+  const outPath = path.join(OUT, outName);
+  const old = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf8') : null;
+  if (old === html) {
+    console.log(outName + ' <- ' + src + ' | unchanged');
+  } else {
+    fs.writeFileSync(outPath, html, 'utf8');
+    changed.push(outName);
+    console.log(outName + ' <- ' + src + ' | ' + title);
+  }
+}
+
+// Set lastmod = today only for case study pages whose HTML changed.
+const sitemapPath = path.join(ROOT, 'sitemap.xml');
+if (changed.length && fs.existsSync(sitemapPath)) {
+  let xml = fs.readFileSync(sitemapPath, 'utf8');
+  let updated = 0;
+  for (const outName of changed) {
+    const loc = BASE + 'projects/' + outName;
+    const re = new RegExp('(<loc>' + loc.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '</loc>\\s*<lastmod>)[^<]*(</lastmod>)');
+    if (re.test(xml)) {
+      xml = xml.replace(re, '$1' + today + '$2');
+      updated++;
+    } else {
+      console.warn('sitemap.xml: no entry for ' + loc);
+    }
+  }
+  fs.writeFileSync(sitemapPath, xml, 'utf8');
+  console.log('sitemap.xml: lastmod set to ' + today + ' for ' + updated + ' case study pages');
 }
