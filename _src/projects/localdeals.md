@@ -1,4 +1,4 @@
-# Local Deals Fundraising — Digital Coupon Fundraising Platform
+# Local Deals — Digital Coupon Fundraising
 
 > **Type:** Full-Stack Web Application + Mobile App &nbsp;|&nbsp; **Industry:** Community Fundraising / Local Commerce  
 > **Live Site:** [localdealsfundraising.com](https://localdealsfundraising.com/) &nbsp;|&nbsp; **Copyright:** 2024

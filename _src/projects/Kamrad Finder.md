@@ -1,4 +1,4 @@
-# Kamrad Finder — Travel Companion Matching Platform
+# Kamrad Finder — Travel Companion Matching
 
 > **Type:** Full-Stack Web Application &nbsp;|&nbsp; **Industry:** Travel & Social Networking  
 > **Live Site:** [kamradfinder.com](https://www.kamradfinder.com/) &nbsp;|&nbsp; **Copyright:** 2022–2024

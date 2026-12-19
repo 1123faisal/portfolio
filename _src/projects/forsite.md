@@ -1,4 +1,4 @@
-# ForSite — Enterprise Medical Field Services Platform
+# ForSite — Medical Field Services Platform
 
 > **Version:** 2.2.29 &nbsp;|&nbsp; **Type:** Single-Page Application &nbsp;|&nbsp; **Industry:** Healthcare / Medical Equipment Services  
 > **Live Portal:** [forsite.fortecmedical.com](https://forsite.fortecmedical.com/PortalApp/#/login) &nbsp;|&nbsp; **Client:** [ForTec Medical](https://fortecmedical.com/) — Hudson, OH
