@@ -220,7 +220,7 @@ button{font-family:inherit;background:none;border:none;cursor:pointer}
 .theme-btn .icon-moon{display:none}
 [data-theme="light"] .theme-btn .icon-sun{display:none}
 [data-theme="light"] .theme-btn .icon-moon{display:block}
-main{padding:88px 0 96px}
+main.wrap{padding:88px 24px 96px}
 #content:focus{outline:none}
 .doc h1{font-family:var(--ff-display);font-size:clamp(32px,5vw,46px);font-weight:800;line-height:1.12;letter-spacing:-.5px;margin-bottom:28px}
 .doc h2{font-family:var(--ff-display);font-size:clamp(23px,3.2vw,30px);font-weight:700;line-height:1.2;margin:56px 0 18px;padding-top:32px;border-top:1px solid var(--border);letter-spacing:-.2px}
@@ -246,7 +246,7 @@ main{padding:88px 0 96px}
 .foot-in a{color:var(--text-2)}
 .foot-in a:hover{color:var(--accent)}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
-@media (max-width:600px){main{padding:52px 0 72px}.head-in{height:58px}.brand{font-size:16px}.doc p,.doc ul,.doc ol{font-size:15px}}
+@media (max-width:600px){main.wrap{padding:52px 24px 72px}.head-in{height:58px}.brand{font-size:16px}.doc p,.doc ul,.doc ol{font-size:15px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body{transition:none}}
 `;
 
