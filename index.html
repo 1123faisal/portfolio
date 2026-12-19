@@ -275,11 +275,6 @@
       font-weight:700 !important; padding:7px 18px !important; border-radius:8px !important;
     }
     .nav-cta:hover { box-shadow:0 4px 16px rgba(var(--accent-rgb),.4) !important; transform:translateY(-1px); }
-    .nav-html {
-      font-size:11.5px !important; padding:6px 6px !important; color:var(--text-3) !important;
-      white-space:nowrap;
-    }
-    .nav-html:hover { color:var(--accent) !important; background:transparent !important; }
     .nav-right { display:flex; align-items:center; gap:6px; }
     .theme-btn {
       width:38px; height:38px; display:flex; align-items:center; justify-content:center;
@@ -360,12 +355,6 @@
 
     .hero-tag  { font-size:clamp(14px,1.8vw,16px); color:var(--text-2); max-width:490px; line-height:1.75; margin-bottom:34px; }
     .hero-ctas { display:flex; gap:14px; flex-wrap:wrap; margin-bottom:44px; }
-    .resume-html {
-      font-size:12.5px; font-weight:500; color:var(--text-3); align-self:center;
-      text-decoration:underline; text-decoration-color:rgba(var(--accent-rgb),.45);
-      text-underline-offset:3px; transition:var(--t);
-    }
-    .resume-html:hover { color:var(--accent); text-decoration-color:var(--accent); }
     .hero-soc  { display:flex; gap:12px; }
     .soc-btn   {
       width:40px; height:40px; display:flex; align-items:center; justify-content:center;
@@ -593,10 +582,6 @@
     /* ═══════════════════════════════════════════════════
        RESPONSIVE
     ═══════════════════════════════════════════════════ */
-    @media(max-width:960px){
-      .nav-links  { display:none; }
-      .nav-burger { display:flex; }
-    }
     @media(max-width:880px){
       .hero-grid { grid-template-columns:1fr; gap:36px; text-align:center; }
       .hero-photo-wrap { order:-1; margin:0 auto; }
@@ -792,7 +777,6 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a href="faisal_khan_resume.html" target="_blank" rel="noopener" class="nav-html">View HTML Resume</a></li>
         <li><a href="faisal_khan_resume.pdf" download class="nav-cta">↓ Resume</a></li>
       </ul>
       <div class="nav-right">
@@ -820,7 +804,6 @@
   <a href="#experience" aria-label="Experience">Experience</a>
   <a href="#contact" aria-label="Contact">Contact</a>
   <a href="faisal_khan_resume.pdf" download aria-label="Download Resume" style="color:var(--accent);margin-top:6px;">↓ Download Resume</a>
-  <a href="faisal_khan_resume.html" target="_blank" rel="noopener" aria-label="View HTML Resume" style="color:var(--accent);font-size:13px;">View HTML Resume</a>
 </nav>
 
 <main id="main" tabindex="-1">
@@ -864,7 +847,6 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Resume
           </a>
-          <a href="faisal_khan_resume.html" target="_blank" rel="noopener" class="resume-html">View HTML Resume</a>
           <button type="button" class="btn-s" data-twin-open aria-controls="twin-panel" aria-expanded="false">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
             Ask My AI Twin
