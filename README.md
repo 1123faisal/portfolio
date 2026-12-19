@@ -52,6 +52,9 @@
 ![Lazy Loading](https://img.shields.io/badge/Lazy_Loading-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Route Guards](https://img.shields.io/badge/Route_Guards-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Signals](https://img.shields.io/badge/Signals_(v17+)-DD0031?style=flat-square&logo=angular&logoColor=white)
+![SSR](https://img.shields.io/badge/SSR_(Angular_Universal)-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![WCAG](https://img.shields.io/badge/WCAG_Accessibility-005A9C?style=flat-square&logo=w3c&logoColor=white)
 
 **🎨 UI & Styling**
 
@@ -67,6 +70,7 @@
 ![NX](https://img.shields.io/badge/NX_Monorepo-143055?style=flat-square&logo=nx&logoColor=white)
 ![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
@@ -83,6 +87,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
@@ -168,6 +173,7 @@ node scripts/build-projects.js
 - **Light and dark themes** — the toggle in the header switches the theme. The first visit follows the device setting, and the chosen theme is saved. Case study pages use the same themes.
 - **Inter font** — the portfolio, case studies and resume all use Inter.
 - **Teal resume** — the HTML resume and PDF use the teal accent `#00728f` and dark teal headings `#005a73`.
+- **Two DOCX resumes** — a Frontend version (`Faisal_Khan_Resume_Frontend.docx`) and a Full-Stack (MEAN) version (`Faisal_Khan_Resume_FullStack.docx`). Both are linked in the site footer.
 
 ## 🎓 Education
 
@@ -194,7 +200,9 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
 [![Resume](https://img.shields.io/badge/Download_Resume-PDF-00728f?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.pdf) &nbsp;
-[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-00728f?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html)
+[![HTML Resume](https://img.shields.io/badge/View_HTML_Resume-00728f?style=for-the-badge&logo=html5&logoColor=white)](https://1123faisal.github.io/portfolio/faisal_khan_resume.html) &nbsp;
+[![Frontend Resume](https://img.shields.io/badge/Frontend_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume_Frontend.docx) &nbsp;
+[![Full-Stack Resume](https://img.shields.io/badge/Full--Stack_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume_FullStack.docx)
 
 *Built with ❤️ from Bhopal, India · 2026*
 
