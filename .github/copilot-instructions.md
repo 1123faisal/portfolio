@@ -22,8 +22,8 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 ## Design Conventions
 
 ### Resume (`faisal_khan_resume.html`)
-- Accent color: `#1a4f9c` (blue), dark heading: `#0d2d6e`
-- Fonts: system stack — `'Segoe UI', 'Helvetica Neue', Arial, sans-serif`
+- Accent color: `#00728f` (teal), heading color: `#005a73` (dark teal)
+- Fonts via Google Fonts: Inter only, with `system-ui` fallback
 - Page width: `860px`, padding: `44px 52px`
 - All styles are inline in `<style>` inside `<head>` — no external CSS files
 - Print-first layout; avoid changes that break `@media print`
