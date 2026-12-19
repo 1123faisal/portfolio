@@ -8,7 +8,7 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 ## Files
 | File | Purpose |
 |------|---------|
-| `index.html` | Dark-theme portfolio website (main page) |
+| `index.html` | Portfolio website with light and dark themes (main page) |
 | `faisal_khan_resume.html` | Print-optimized, single-page resume |
 | `faisal_khan_resume.pdf` | PDF download version of the resume (regenerate from the HTML after edits) |
 | `passport-img.jfif` | Profile photo asset |
@@ -29,12 +29,14 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 - Print-first layout; avoid changes that break `@media print`
 
 ### Portfolio (`index.html`)
-- Dark theme via CSS custom properties defined in `:root`
-- Accent: `--accent: #00d4ff` (cyan), background: `--bg: #0d0f14`
-- Fonts via Google Fonts: Space Grotesk (headings), Inter (body), JetBrains Mono (code)
+- Light and dark themes via CSS custom properties: dark values in `:root`, light values in `[data-theme="light"]`
+- Theme toggle in the nav saves the choice in `localStorage` key `fk-theme`; first visit follows `prefers-color-scheme`. The case study pages in `projects/` use the same theme variables and toggle
+- Dark theme: accent `--accent: #00d4ff` (cyan), background `--bg: #0d0f14`, text `--text: #eef0f8`
+- Light theme: accent `--accent: #00728f` (teal), background `--bg: #f5f7fa`, text `--text: #10141c`
+- Fonts via Google Fonts: Inter for headings, body and code (no other font families; `--ff-display`, `--ff-body` and `--ff-mono` all use Inter)
 - All styles and scripts are inline inside `index.html`
 - Includes JSON-LD structured data and Open Graph meta tags — keep them accurate
-- Inline JavaScript handles: canvas background, typewriter, nav, mobile menu, scroll reveal, scroll progress, back-to-top, copy email, contact form (Formspree), and the AI twin chat widget (iframe at `https://ai-twin-chat.onrender.com/`)
+- Inline JavaScript handles: theme toggle, canvas background, typewriter, nav, mobile menu, scroll reveal, scroll progress, back-to-top, copy email, contact form (Formspree), and the AI twin chat widget (iframe at `https://ai-twin-chat.onrender.com/`, reloaded with `__theme=light` or `__theme=dark` to match the page theme)
 - Keep progressive enhancement: content must stay visible with JavaScript disabled (`noscript` rules)
 
 ## Conventions
