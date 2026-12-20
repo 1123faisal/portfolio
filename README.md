@@ -65,6 +65,11 @@
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES2022+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
+**🤖 AI & Productivity**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-000000?style=flat-square&logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI_/_Azure_OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+
 **🔧 Tooling & Quality**
 
 ![NX](https://img.shields.io/badge/NX_Monorepo-143055?style=flat-square&logo=nx&logoColor=white)
@@ -86,6 +91,8 @@
 **🧱 Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 
