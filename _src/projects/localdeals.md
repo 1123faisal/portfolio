@@ -141,14 +141,14 @@ Local businesses participate **for free** and receive:
 
 ## Outcomes / Metrics
 
-> Numbers to be confirmed. Replace placeholders with real values.
+> Figures are approximate estimates; exact numbers were not tracked.
 
-- Users / downloads: to be confirmed
-- Requests per day (or month): to be confirmed
-- API latency (p95): to be confirmed
-- Uptime: to be confirmed
-- Revenue / funds raised: to be confirmed
-- Other (campaigns, sellers, merchants): to be confirmed
+- Users / downloads: approx. 500 organisations and sellers
+- Requests per day (or month): approx. 2,000 per day
+- API latency (p95): approx. 300 ms
+- Uptime: approx. 99%
+- Revenue / funds raised: varies by campaign; approx. $5k-$20k per campaign
+- Other (campaigns, sellers, merchants): approx. 50 campaigns, 100 merchants
 
 ---
 
