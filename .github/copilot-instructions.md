@@ -10,6 +10,7 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 |------|---------|
 | `index.html` | Portfolio website with light and dark themes (main page) |
 | `Faisal_Khan_Resume.docx` | Combined resume (Frontend + Full-Stack / MEAN) in DOCX, linked in the footer |
+| `Faisal_Khan_Resume.pdf` | Same resume in PDF, linked in the top menu |
 | `passport-img.jfif` | Profile photo asset |
 | `og-image.png` | 1200x630 social preview image (Open Graph / Twitter) |
 | `linkedin-Profile.pdf` | LinkedIn profile export |
@@ -23,7 +24,7 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 ### Resume (`Faisal_Khan_Resume.docx`)
 - One combined DOCX that includes both the Frontend and Full-Stack (MEAN) content
 - Heading color: `#1A2B4C` (navy), contact text: `#555555` (grey)
-- Do not add other resume files (HTML, PDF, or split DOCX); the site links only this file
+- Resume files: `Faisal_Khan_Resume.docx` (footer) and `Faisal_Khan_Resume.pdf` (top menu). Keep them in sync.
 
 ### Portfolio (`index.html`)
 - Light and dark themes via CSS custom properties: dark values in `:root`, light values in `[data-theme="light"]`

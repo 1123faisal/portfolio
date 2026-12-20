@@ -175,7 +175,7 @@ node scripts/build-projects.js
 
 - **Light and dark themes** — the toggle in the header switches the theme. The first visit follows the device setting, and the chosen theme is saved. Case study pages use the same themes.
 - **Inter font** — the portfolio and case studies use Inter.
-- **One DOCX resume** — `Faisal_Khan_Resume.docx` combines the Frontend and Full-Stack (MEAN) content. It is linked in the site footer.
+- **Resume** — `Faisal_Khan_Resume.docx` (footer) and `Faisal_Khan_Resume.pdf` (top menu) combine the Frontend and Full-Stack (MEAN) content. Keep them in sync.
 
 ## 🎓 Education
 
