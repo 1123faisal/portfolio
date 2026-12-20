@@ -19,7 +19,6 @@ const PAGES = [
   ['localdeals.md', 'localdeals.html'],
   ['MARBLELIFE.md', 'marblelife.html'],
   ['Nikshala.md', 'nikshala.html'],
-  ['backend-api-service.md', 'backend-api-service.html', 'Backend API Service'],
 ];
 
 function esc(s) {
