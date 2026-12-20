@@ -91,7 +91,7 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 | Layer | Technology |
 |-------|------------|
 | **Frontend** | Angular (MEAN stack) |
-| **Backend** | Node.js + Express.js |
+| **Backend** | Node.js + NestJS |
 | **Database** | MongoDB |
 | **Mobile** | Android (Play Store) |
 | **AI Chatbot** | Guruji by Nikshala (Zapier-powered chatbot integration) |
