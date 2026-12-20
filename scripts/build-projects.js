@@ -365,15 +365,16 @@ function hidePlaceholderOutcomes(md) {
   let i = 0;
   while (i < lines.length) {
     if (/^##\s+Outcomes\s*\/\s*Metrics\s*$/i.test(lines[i].trim())) {
-      const section = [];
+      const heading = lines[i];
+      const body = [];
       i++;
-      while (i < lines.length && !/^##\s+/.test(lines[i])) { section.push(lines[i]); i++; }
-      if (/to be confirmed/i.test(section.join('\n'))) {
+      while (i < lines.length && !/^##\s+/.test(lines[i])) { body.push(lines[i]); i++; }
+      if (/to be confirmed/i.test(body.join('\n'))) {
         while (out.length && out[out.length - 1].trim() === '') out.pop();
         continue;
       }
-      out.push(lines[i - section.length - 1]);
-      out.push(...section);
+      out.push(heading);
+      out.push(...body);
       continue;
     }
     out.push(lines[i]);
