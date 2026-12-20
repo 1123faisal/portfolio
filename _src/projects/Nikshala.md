@@ -99,6 +99,42 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 
 ---
 
+## API & Deployment (Backend)
+
+> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
+
+### Stack
+
+| Layer | Technology |
+|-------|------------|
+| **API framework** | NestJS (Node.js) |
+| **Database** | MongoDB |
+| **Auth** | JWT access tokens with role-based guards |
+| **Validation** | DTOs with class-validator on every route |
+| **Storage** | AWS S3 for media and static assets |
+
+### API Areas
+
+- Admission roadmap: step-by-step admission and visa flow
+- University shortlisting: personalised recommendations
+- SOP and document guidance: templates and review flows
+- Courses: German language, TestAS, and other expert courses
+- Progress tracking: user progress and milestones
+- Guruji chatbot: AI-powered Q&A assistant
+- Free resources and tools
+
+### Deployment
+
+- **Compute:** AWS EC2 (and DigitalOcean droplets for some services)
+- **Storage/CDN:** AWS S3 for media and static assets
+- **Domain/DNS:** GoDaddy
+- **Mobile:** Android app published to Google Play Store
+- **Process manager:** PM2 on the server
+- **Environment:** production config via environment variables (DB URI, JWT secrets, S3 keys)
+- **Updates:** manual deploy over SSH; code pulled, built, and restarted
+
+---
+
 ## My Role & Contributions
 
 - Built the **step-by-step admission and visa roadmap module** â€” milestone-based guided flow covering the entire study-abroad journey from research to post-arrival, tailored per destination country and degree level.
