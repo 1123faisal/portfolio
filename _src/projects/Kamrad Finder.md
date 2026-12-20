@@ -126,20 +126,6 @@ Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · Chin
 - **Updates:** manual deploy over SSH; code pulled, built, and restarted
 
 ---
-
-## Outcomes / Metrics
-
-> Figures are approximate estimates; exact numbers were not tracked.
-
-- Users / downloads: approx. 1,000 travellers
-- Requests per day (or month): approx. 5,000 per day
-- API latency (p95): approx. 250 ms
-- Uptime: approx. 99.5%
-- Revenue / funds raised: not applicable (free app)
-- Other (campaigns, sellers, merchants): approx. 200 matches per week
-
----
-
 ## My Role & Contributions
 
 - Built the **destination discovery module** — searchable and filterable catalogue of global destinations with detailed destination pages covering highlights, travel tips, and imagery.

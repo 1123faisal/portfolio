@@ -128,20 +128,6 @@ CAI Drive members unlock exclusive discounts at premium Dubai destinations:
 - **Updates:** manual deploy over SSH; code pulled, built, and restarted
 
 ---
-
-## Outcomes / Metrics
-
-> Figures are approximate estimates; exact numbers were not tracked.
-
-- Users / downloads: approx. 100 bookings
-- Requests per day (or month): approx. 500 per day
-- API latency (p95): approx. 200 ms
-- Uptime: approx. 99%
-- Revenue / funds raised: varies by booking (commission per rental)
-- Other (campaigns, sellers, merchants): approx. 30 listed vehicles
-
----
-
 ## My Role & Contributions
 
 - Built the **car catalogue and search module** — brand filtering, full-text vehicle search (`⌘K` shortcut UX), sorting, and detailed vehicle spec pages.

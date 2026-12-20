@@ -138,20 +138,6 @@ Local businesses participate **for free** and receive:
 - **Updates:** manual deploy over SSH; code pulled, built, and restarted
 
 ---
-
-## Outcomes / Metrics
-
-> Figures are approximate estimates; exact numbers were not tracked.
-
-- Users / downloads: approx. 500 organisations and sellers
-- Requests per day (or month): approx. 2,000 per day
-- API latency (p95): approx. 300 ms
-- Uptime: approx. 99%
-- Revenue / funds raised: varies by campaign; approx. $5k-$20k per campaign
-- Other (campaigns, sellers, merchants): approx. 50 campaigns, 100 merchants
-
----
-
 ## My Role & Contributions
 
 - Built the **fundraising campaign management module** — custom branded organisation pages, individual participant seller pages with shareable links, and campaign configuration tools.
