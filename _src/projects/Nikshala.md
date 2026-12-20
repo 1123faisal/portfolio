@@ -133,20 +133,6 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 - **Updates:** manual deploy over SSH; code pulled, built, and restarted
 
 ---
-
-## Outcomes / Metrics
-
-> Figures are approximate estimates; exact numbers were not tracked.
-
-- Users / downloads: approx. 200 students and consultants
-- Requests per day (or month): approx. 1,000 per day
-- API latency (p95): approx. 300 ms
-- Uptime: approx. 99%
-- Revenue / funds raised: not applicable (service-led)
-- Other (campaigns, sellers, merchants): approx. 50 partner universities
-
----
-
 ## My Role & Contributions
 
 - Built the **step-by-step admission and visa roadmap module** â€” milestone-based guided flow covering the entire study-abroad journey from research to post-arrival, tailored per destination country and degree level.
