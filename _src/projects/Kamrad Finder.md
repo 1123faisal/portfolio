@@ -97,7 +97,6 @@ Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · Chin
 
 ## API & Deployment (Backend)
 
-> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
 
 ### Stack
 

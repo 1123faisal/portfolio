@@ -16,7 +16,6 @@ By providing a dynamic and user-friendly interface, HealthSafe has facilitated t
 
 ## API & Deployment (Backend)
 
-> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
 
 ### Stack
 

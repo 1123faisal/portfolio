@@ -99,7 +99,6 @@ CAI Drive members unlock exclusive discounts at premium Dubai destinations:
 
 ## API & Deployment (Backend)
 
-> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
 
 ### Stack
 

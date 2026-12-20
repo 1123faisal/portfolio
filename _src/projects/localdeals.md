@@ -106,7 +106,6 @@ Local businesses participate **for free** and receive:
 
 ## API & Deployment (Backend)
 
-> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
 
 ### Stack
 

@@ -101,7 +101,6 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 
 ## API & Deployment (Backend)
 
-> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
 
 ### Stack
 
