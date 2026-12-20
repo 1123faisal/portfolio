@@ -144,3 +144,4 @@ npm run build-version  # Auto-generate src/version.ts from git tag
 - Established component conventions (standalone components, Signals, SCSS design tokens) and coding standards adopted team-wide; enforced via ESLint strict rules.
 - Delivered Dark Mode, i18n infrastructure, and SignalR real-time notifications across the application.
 - Supported 12 surgical specialties and 30+ medical device type workflows through configurable, role-aware UI modules.
+- Used Claude Code to automate coding, code review, pull request creation, commits, and Jira ticket management for the ForSite project.
