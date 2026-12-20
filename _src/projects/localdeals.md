@@ -140,6 +140,19 @@ Local businesses participate **for free** and receive:
 
 ---
 
+## Outcomes / Metrics
+
+> Numbers to be confirmed. Replace placeholders with real values.
+
+- Users / downloads: to be confirmed
+- Requests per day (or month): to be confirmed
+- API latency (p95): to be confirmed
+- Uptime: to be confirmed
+- Revenue / funds raised: to be confirmed
+- Other (campaigns, sellers, merchants): to be confirmed
+
+---
+
 ## My Role & Contributions
 
 - Built the **fundraising campaign management module** — custom branded organisation pages, individual participant seller pages with shareable links, and campaign configuration tools.

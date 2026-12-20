@@ -135,6 +135,19 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 
 ---
 
+## Outcomes / Metrics
+
+> Numbers to be confirmed. Replace placeholders with real values.
+
+- Users / downloads: to be confirmed
+- Requests per day (or month): to be confirmed
+- API latency (p95): to be confirmed
+- Uptime: to be confirmed
+- Revenue / funds raised: to be confirmed
+- Other (campaigns, sellers, merchants): to be confirmed
+
+---
+
 ## My Role & Contributions
 
 - Built the **step-by-step admission and visa roadmap module** â€” milestone-based guided flow covering the entire study-abroad journey from research to post-arrival, tailored per destination country and degree level.
