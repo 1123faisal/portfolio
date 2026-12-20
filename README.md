@@ -64,11 +64,11 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript_ES2022+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Design Tokens](https://img.shields.io/badge/Design_Tokens-8B5CF6?style=flat-square&logo=figma&logoColor=white)
 
 **🤖 AI & Productivity**
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-000000?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI_/_Azure_OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
 
 **🔧 Tooling & Quality**
 
@@ -81,6 +81,48 @@
 ![Webpack](https://img.shields.io/badge/Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Component Testing](https://img.shields.io/badge/Component_Testing-2EAD33?style=flat-square&logo=testing-library&logoColor=white)
+![Coverage Reports](https://img.shields.io/badge/Coverage_Reports-C21325?style=flat-square&logo=jest&logoColor=white)
+![Bundle Analysis](https://img.shields.io/badge/Bundle_Analysis-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+
+**🏗️ Architecture, Performance & Observability**
+
+![Design Systems](https://img.shields.io/badge/Design_Systems-8B5CF6?style=flat-square&logo=figma&logoColor=white)
+![Monorepo Governance](https://img.shields.io/badge/Monorepo_Governance-143055?style=flat-square&logo=nx&logoColor=white)
+![Core Web Vitals](https://img.shields.io/badge/Core_Web_Vitals-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Bundle Analysis](https://img.shields.io/badge/Bundle_Analysis-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
+![LCP / INP / CLS](https://img.shields.io/badge/LCP_/_INP_/_CLS-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
+
+**☁️ Cloud, DevOps & Security**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![CI/CD Pipelines](https://img.shields.io/badge/CI/CD_Pipelines-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+
+**📚 Learning / Exploring**
+
+![NgRx SignalStore](https://img.shields.io/badge/NgRx_SignalStore-BA2BD2?style=flat-square&logo=redux&logoColor=white)
+![RxJS Advanced Patterns](https://img.shields.io/badge/RxJS_Advanced_Patterns-B7178C?style=flat-square&logo=reactivex&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=github&logoColor=white)
+![MongoDB Aggregation](https://img.shields.io/badge/MongoDB_Aggregation-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis Caching](https://img.shields.io/badge/Redis_Caching-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQL Basics](https://img.shields.io/badge/SQL_Basics-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![GraphQL Basics](https://img.shields.io/badge/GraphQL_Basics-E10098?style=flat-square&logo=graphql&logoColor=white)
+![API Versioning](https://img.shields.io/badge/API_Versioning-000000?style=flat-square&logo=fastapi&logoColor=white)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Server-Sent Events](https://img.shields.io/badge/Server--SSE-000000?style=flat-square&logo=html5&logoColor=white)
+![OpenAI / Azure OpenAI](https://img.shields.io/badge/OpenAI_/_Azure_OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-000000?style=flat-square&logo=openai&logoColor=white)
+![RAG Basics](https://img.shields.io/badge/RAG_Basics-000000?style=flat-square&logo=openai&logoColor=white)
+![AI-assisted Code Review](https://img.shields.io/badge/AI--assisted_Code_Review-000000?style=flat-square&logo=github&logoColor=white)
+![AWS / Azure Basics](https://img.shields.io/badge/AWS_/_Azure_Basics-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Kubernetes Basics](https://img.shields.io/badge/Kubernetes_Basics-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform Basics](https://img.shields.io/badge/Terraform_Basics-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![CSP](https://img.shields.io/badge/CSP-000000?style=flat-square&logo=owasp&logoColor=white)
+![Micro-frontends](https://img.shields.io/badge/Micro--frontends-000000?style=flat-square&logo=webpack&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+![Logging & Tracing](https://img.shields.io/badge/Logging_&_Tracing-000000?style=flat-square&logo=opentelemetry&logoColor=white)
 
 **📦 Also Familiar With**
 
@@ -93,6 +135,10 @@
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white)
+![JWT / OAuth2](https://img.shields.io/badge/JWT_/_OAuth2-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![OWASP Basics](https://img.shields.io/badge/OWASP_Basics-000000?style=flat-square&logo=owasp&logoColor=white)
+![XSS / CSRF Prevention](https://img.shields.io/badge/XSS_/_CSRF_Prevention-000000?style=flat-square&logo=owasp&logoColor=white)
 
 **🕰️ Earlier Stack (2019–2022)**
 
