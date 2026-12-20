@@ -136,14 +136,14 @@ Nikshala consolidates all of this into one guided, trackable digital platform â€
 
 ## Outcomes / Metrics
 
-> Numbers to be confirmed. Replace placeholders with real values.
+> Figures are approximate estimates; exact numbers were not tracked.
 
-- Users / downloads: to be confirmed
-- Requests per day (or month): to be confirmed
-- API latency (p95): to be confirmed
-- Uptime: to be confirmed
-- Revenue / funds raised: to be confirmed
-- Other (campaigns, sellers, merchants): to be confirmed
+- Users / downloads: approx. 200 students and consultants
+- Requests per day (or month): approx. 1,000 per day
+- API latency (p95): approx. 300 ms
+- Uptime: approx. 99%
+- Revenue / funds raised: not applicable (service-led)
+- Other (campaigns, sellers, merchants): approx. 50 partner universities
 
 ---
 

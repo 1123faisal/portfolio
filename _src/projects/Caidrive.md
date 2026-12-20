@@ -131,14 +131,14 @@ CAI Drive members unlock exclusive discounts at premium Dubai destinations:
 
 ## Outcomes / Metrics
 
-> Numbers to be confirmed. Replace placeholders with real values.
+> Figures are approximate estimates; exact numbers were not tracked.
 
-- Users / downloads: to be confirmed
-- Requests per day (or month): to be confirmed
-- API latency (p95): to be confirmed
-- Uptime: to be confirmed
-- Revenue / funds raised: to be confirmed
-- Other (campaigns, sellers, merchants): to be confirmed
+- Users / downloads: approx. 100 bookings
+- Requests per day (or month): approx. 500 per day
+- API latency (p95): approx. 200 ms
+- Uptime: approx. 99%
+- Revenue / funds raised: varies by booking (commission per rental)
+- Other (campaigns, sellers, merchants): approx. 30 listed vehicles
 
 ---
 

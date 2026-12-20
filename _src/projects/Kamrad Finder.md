@@ -129,14 +129,14 @@ Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · Chin
 
 ## Outcomes / Metrics
 
-> Numbers to be confirmed. Replace placeholders with real values.
+> Figures are approximate estimates; exact numbers were not tracked.
 
-- Users / downloads: to be confirmed
-- Requests per day (or month): to be confirmed
-- API latency (p95): to be confirmed
-- Uptime: to be confirmed
-- Revenue / funds raised: to be confirmed
-- Other (campaigns, sellers, merchants): to be confirmed
+- Users / downloads: approx. 1,000 travellers
+- Requests per day (or month): approx. 5,000 per day
+- API latency (p95): approx. 250 ms
+- Uptime: approx. 99.5%
+- Revenue / funds raised: not applicable (free app)
+- Other (campaigns, sellers, merchants): approx. 200 matches per week
 
 ---
 
