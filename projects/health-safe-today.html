@@ -130,6 +130,14 @@ main.wrap{padding:88px 24px 96px}
 <p>The outcome of the HealthSafe project has been remarkable. The platform offers individuals the convenience of accessing their health records on their mobile devices, similar to accessing their bank accounts. This empowers users to have greater control over their health data and make informed decisions about their well-being.</p>
 <p>HealthSafe's interoperable platform has brought together various stakeholders in the healthcare industry, including healthcare providers, laboratories, and pharmacies, onto a single integrated platform. This has resulted in improved coordination, streamlined processes, and enhanced healthcare outcomes for individuals.</p>
 <p>By providing a dynamic and user-friendly interface, HealthSafe has facilitated the digitization of health records and has made healthcare more accessible and efficient. The project has paved the way for a future where individuals can take charge of their health and leverage technology to enhance their overall well-being.</p>
+<h2>API &amp; Deployment (Backend)</h2>
+<blockquote><p>Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.</p></blockquote>
+<h3>Stack</h3>
+<div class="table-wrap"><table><thead><tr><th>Layer</th><th>Technology</th></tr></thead><tbody><tr><td><strong>API framework</strong></td><td>Node.js REST APIs (NestJS-style modules)</td></tr><tr><td><strong>Database</strong></td><td>MongoDB</td></tr><tr><td><strong>Auth</strong></td><td>JWT access tokens with role-based guards</td></tr><tr><td><strong>Integration</strong></td><td>Interoperable ecosystem: providers, labs, pharmacies</td></tr><tr><td><strong>Storage</strong></td><td>AWS S3 for media and static assets</td></tr></tbody></table></div>
+<h3>API Areas</h3>
+<ul><li>Health records: read and manage personal health data</li><li>Provider, lab, and pharmacy integration endpoints</li><li>Interoperable data exchange across stakeholders</li><li>User authentication and role management</li></ul>
+<h3>Deployment</h3>
+<ul><li><strong>Compute:</strong> AWS EC2 (and DigitalOcean droplets for some services)</li><li><strong>Storage/CDN:</strong> AWS S3 for media and static assets</li><li><strong>Domain/DNS:</strong> GoDaddy</li><li><strong>Mobile:</strong> mobile-first app distributed via app stores</li><li><strong>Process manager:</strong> PM2 on the server</li><li><strong>Environment:</strong> production config via environment variables (DB URI, JWT secrets, S3 keys)</li><li><strong>Updates:</strong> manual deploy over SSH; code pulled, built, and restarted</li></ul>
   </article>
 </main>
 <footer class="site-foot">

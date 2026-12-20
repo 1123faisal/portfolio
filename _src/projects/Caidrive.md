@@ -97,6 +97,39 @@ CAI Drive members unlock exclusive discounts at premium Dubai destinations:
 
 ---
 
+## API & Deployment (Backend)
+
+> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
+
+### Stack
+
+| Layer | Technology |
+|-------|------------|
+| **API framework** | NestJS (Node.js) |
+| **Database** | MongoDB |
+| **Auth** | JWT access tokens with role-based guards |
+| **Validation** | DTOs with class-validator on every route |
+| **Storage** | AWS S3 for media and static assets |
+
+### API Areas
+
+- Car discovery and booking: search, availability, reservation flow
+- User accounts and authentication
+- Partner locations: lifestyle membership and partner data
+- Rides: chauffeur service booking and tracking
+- Service guarantees and support flows
+
+### Deployment
+
+- **Compute:** AWS EC2 (and DigitalOcean droplets for some services)
+- **Storage/CDN:** AWS S3 for media and static assets
+- **Domain/DNS:** GoDaddy
+- **Process manager:** PM2 on the server
+- **Environment:** production config via environment variables (DB URI, JWT secrets, S3 keys)
+- **Updates:** manual deploy over SSH; code pulled, built, and restarted
+
+---
+
 ## My Role & Contributions
 
 - Built the **car catalogue and search module** — brand filtering, full-text vehicle search (`⌘K` shortcut UX), sorting, and detailed vehicle spec pages.
