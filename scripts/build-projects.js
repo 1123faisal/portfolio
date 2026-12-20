@@ -359,38 +359,13 @@ ${bodyHtml}
 `;
 }
 
-function hidePlaceholderOutcomes(md) {
-  const lines = md.replace(/\r\n?/g, '\n').split('\n');
-  const out = [];
-  let i = 0;
-  while (i < lines.length) {
-    if (/^##\s+Outcomes\s*\/\s*Metrics\s*$/i.test(lines[i].trim())) {
-      const heading = lines[i];
-      const body = [];
-      i++;
-      while (i < lines.length && !/^##\s+/.test(lines[i])) { body.push(lines[i]); i++; }
-      if (/to be confirmed/i.test(body.join('\n'))) {
-        while (out.length && out[out.length - 1].trim() === '') out.pop();
-        continue;
-      }
-      out.push(heading);
-      out.push(...body);
-      continue;
-    }
-    out.push(lines[i]);
-    i++;
-  }
-  return out.join('\n');
-}
-
 const BASE = 'https://1123faisal.github.io/portfolio/';
 const today = new Date().toISOString().slice(0, 10);
 
 const changed = [];
 
 for (const [src, outName, fallbackTitle] of PAGES) {
-  const rawMd = fs.readFileSync(path.join(SRC, src), 'utf8');
-  const md = hidePlaceholderOutcomes(rawMd);
+  const md = fs.readFileSync(path.join(SRC, src), 'utf8');
   const title = metaTitle(md, fallbackTitle || src.replace(/\.md$/, ''));
   let body = mdToHtml(md);
   if (!/<h1>/.test(body)) body = '<h1>' + esc(title) + '</h1>\n' + body;
