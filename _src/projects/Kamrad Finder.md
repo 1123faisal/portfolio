@@ -128,6 +128,19 @@ Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · Chin
 
 ---
 
+## Outcomes / Metrics
+
+> Numbers to be confirmed. Replace placeholders with real values.
+
+- Users / downloads: to be confirmed
+- Requests per day (or month): to be confirmed
+- API latency (p95): to be confirmed
+- Uptime: to be confirmed
+- Revenue / funds raised: to be confirmed
+- Other (campaigns, sellers, merchants): to be confirmed
+
+---
+
 ## My Role & Contributions
 
 - Built the **destination discovery module** — searchable and filterable catalogue of global destinations with detailed destination pages covering highlights, travel tips, and imagery.

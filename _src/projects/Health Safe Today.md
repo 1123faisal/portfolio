@@ -44,3 +44,14 @@ By providing a dynamic and user-friendly interface, HealthSafe has facilitated t
 - **Process manager:** PM2 on the server
 - **Environment:** production config via environment variables (DB URI, JWT secrets, S3 keys)
 - **Updates:** manual deploy over SSH; code pulled, built, and restarted
+
+## Outcomes / Metrics
+
+> Numbers to be confirmed. Replace placeholders with real values.
+
+- Users / downloads: to be confirmed
+- Requests per day (or month): to be confirmed
+- API latency (p95): to be confirmed
+- Uptime: to be confirmed
+- Revenue / funds raised: to be confirmed
+- Other (campaigns, sellers, merchants): to be confirmed
