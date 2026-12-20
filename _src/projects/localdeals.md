@@ -104,6 +104,42 @@ Local businesses participate **for free** and receive:
 
 ---
 
+## API & Deployment (Backend)
+
+> Note: exact endpoint names are being documented. The summary below reflects the stack and deploy setup I owned.
+
+### Stack
+
+| Layer | Technology |
+|-------|------------|
+| **API framework** | NestJS (Node.js) |
+| **Database** | MongoDB |
+| **Auth** | JWT access tokens with role-based guards (admin, seller, merchant, supporter) |
+| **Validation** | DTOs with class-validator on every route |
+| **Storage** | AWS S3 for media and static assets |
+
+### API Areas
+
+- Campaign management: organisation pages, seller pages, campaign config
+- Progress tracking: real-time sales and per-member breakdowns
+- Revenue flows: app purchase integration and direct donations
+- Merchant portal: business profiles, offers, Google Maps pins, push notifications
+- Coupon redemption: single-use redemption with redeemed-state tracking
+- Analytics: impressions, coupons added, redemptions per business
+- Social sharing: share links for organisations and sellers
+- Yearly renewal: supporter records and year-over-year fund comparison
+
+### Deployment
+
+- **Compute:** AWS EC2 (and DigitalOcean droplets for some services)
+- **Storage/CDN:** AWS S3 for media and static assets
+- **Domain/DNS:** GoDaddy
+- **Process manager:** PM2 on the server
+- **Environment:** production config via environment variables (DB URI, JWT secrets, S3 keys)
+- **Updates:** manual deploy over SSH; code pulled, built, and restarted
+
+---
+
 ## My Role & Contributions
 
 - Built the **fundraising campaign management module** — custom branded organisation pages, individual participant seller pages with shareable links, and campaign configuration tools.
