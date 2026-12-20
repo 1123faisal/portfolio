@@ -103,7 +103,7 @@ Alaska · Argentina · Australia · Boston · Brazil · Calgary (Canada) · Chin
 
 | Layer | Technology |
 |-------|------------|
-| **API framework** | NestJS (Node.js) |
+| **API framework** | Express.js (Node.js) |
 | **Database** | MongoDB |
 | **Auth** | JWT access tokens with role-based guards |
 | **Validation** | DTOs with class-validator on every route |

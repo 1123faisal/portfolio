@@ -89,7 +89,7 @@ CAI Drive members unlock exclusive discounts at premium Dubai destinations:
 | Layer | Technology |
 |-------|------------|
 | **Frontend** | Angular (MEAN stack) |
-| **Backend** | Node.js + Express.js |
+| **Backend** | Node.js + NestJS |
 | **Database** | MongoDB |
 | **Authentication** | JWT, OAuth 2.0 (Google, Apple) |
 | **Payments** | Secure payment gateway integration |

@@ -22,7 +22,7 @@ By providing a dynamic and user-friendly interface, HealthSafe has facilitated t
 
 | Layer | Technology |
 |-------|------------|
-| **API framework** | Node.js REST APIs (NestJS-style modules) |
+| **API framework** | NestJS (Node.js) |
 | **Database** | MongoDB |
 | **Auth** | JWT access tokens with role-based guards |
 | **Integration** | Interoperable ecosystem: providers, labs, pharmacies |
