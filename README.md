@@ -233,6 +233,18 @@ node scripts/build-projects.js
 **Bachelor of Technology — Information Technology**  
 Sagar Institute of Science & Technology, Bhopal · 2019
 
+## 📜 Certifications
+
+Angular · Node.js · React.js · Go · LLM Engineer · htmx · Micro Frontends with React · GenAI · Flutter · SvelteKit
+
+## 🌐 Languages
+
+English · Hindi · Urdu
+
+## ⏳ Notice Period
+
+2 months
+
 ## 💼 Work Experience
 
 | Period | Company | Role |
