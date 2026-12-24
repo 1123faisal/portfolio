@@ -279,8 +279,9 @@ function page(title, desc, bodyHtml, canonical) {
   <meta property="og:url" content="${canonical}" />
   <meta property="og:title" content="${esc(fullTitle)}" />
   <meta property="og:description" content="${esc(desc)}" />
-  <meta property="og:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
-  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image" content="https://1123faisal.github.io/portfolio/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:secure_url" content="https://1123faisal.github.io/portfolio/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Faisal Khan – Senior Full-Stack Engineer (Angular + Node.js/MEAN)" />
@@ -288,7 +289,7 @@ function page(title, desc, bodyHtml, canonical) {
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(fullTitle)}" />
   <meta name="twitter:description" content="${esc(desc)}" />
-  <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/og-image.png" />
+  <meta name="twitter:image" content="https://1123faisal.github.io/portfolio/og-image.jpg" />
   <meta name="twitter:image:alt" content="Faisal Khan – Senior Full-Stack Engineer (Angular + Node.js/MEAN)" />
   <!-- Canonical -->
   <link rel="canonical" href="${canonical}" />
