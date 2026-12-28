@@ -740,6 +740,14 @@
     }
     .twin-panel-close:hover { color:var(--accent); background:var(--accent-glow); }
     .twin-panel iframe { flex:1; width:100%; border:0; background:#0d0d10; }
+    /* The loading message covers the chat until the chat says it's ready */
+    .twin-frame { position:relative; flex:1; display:flex; min-height:0; }
+    .twin-loading { display:none; position:absolute; inset:0; background:var(--bg); flex-direction:column; align-items:center; justify-content:center; gap:14px; padding:28px; text-align:center; font-size:14.5px; line-height:1.65; color:var(--text-2); }
+    .twin-panel.loading .twin-loading { display:flex; }
+    .twin-loading strong { color:var(--text); font-size:16px; }
+    .twin-loading a { color:var(--accent); text-decoration:underline; }
+    .twin-spin { width:30px; height:30px; border-radius:50%; border:3px solid var(--border-a); border-top-color:var(--accent); animation:spin 1s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .twin-spin { animation:none; } }
     [data-theme="light"] .twin-panel iframe { background:#f4f4f6; }
     @media (max-width: 600px) {
       /* Hidden until JS shows it, so it never covers the hero buttons on first paint. */
@@ -1187,7 +1195,7 @@
         </div>
         <div class="proj-impact">
           <span>⚡</span>
-          <span class="impact-txt">40+ NgRx slices · 12 surgical specialties · v2.2.29</span>
+          <span class="impact-txt">40+ NgRx slices · 12 surgical specialties</span>
         </div>
         <div class="proj-links">
           <a href="projects/forsite.html" class="proj-lnk">
@@ -1888,6 +1896,13 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     <span class="twin-panel-title">Faisal's AI twin<small>Ask about my experience, or paste a job description</small></span>
     <button type="button" class="twin-panel-close" id="twin-close" aria-label="Close chat">&times;</button>
   </div>
+  <div class="twin-frame" id="twin-frame">
+    <div class="twin-loading">
+      <span class="twin-spin" aria-hidden="true"></span>
+      <div role="status" id="twin-loading-text"></div>
+      <p>In a hurry? Email me at <a href="mailto:faisalsistec@gmail.com">faisalsistec@gmail.com</a></p>
+    </div>
+  </div>
 </div>
 <button type="button" class="twin-launcher" id="twin-launcher" aria-controls="twin-panel" aria-expanded="false">
   <span class="twin-dot" aria-hidden="true"></span>Ask my AI twin
@@ -1915,16 +1930,40 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     var light = document.documentElement.getAttribute('data-theme') === 'light';
     return TWIN_URL + '?embed=1&__theme=' + (light ? 'light' : 'dark');
   }
+  // The chat can take a minute to wake, and until then the frame is blank or shows a server error.
+  // So show a loading message until the chat itself says it's ready.
+  const loadingText = document.getElementById('twin-loading-text');
+  let loadId = 0, ready = false, retryTimer = 0;
+  function say(title, text) {
+    loadingText.innerHTML = '<strong>' + title + '</strong><br />' + text;
+  }
+  function loadChat(frame) {
+    const id = ++loadId;
+    ready = false;
+    clearTimeout(retryTimer);
+    panel.classList.add('loading');
+    say('Opening the chat…', 'This usually takes a few seconds.');
+    setTimeout(function () { if (id === loadId && !ready) say('Waking up my AI twin…', 'It sleeps when nobody is chatting. This can take up to a minute.'); }, 5000);
+    setTimeout(function () { if (id === loadId && !ready) say('This is taking longer than usual', 'I\'ll keep trying, or you can email me instead.'); }, 75000);
+    frame.src = twinSrc();
+  }
+  window.addEventListener('message', function (e) {
+    const frame = panel.querySelector('iframe');
+    if (e.data !== 'twin-ready' || !frame || e.source !== frame.contentWindow || e.origin !== new URL(TWIN_URL).origin) return;
+    ready = true;
+    clearTimeout(retryTimer);
+    panel.classList.remove('loading');
+  });
+
   new MutationObserver(function () {
     var frame = panel.querySelector('iframe');
-    if (frame) frame.src = twinSrc();
+    if (frame) loadChat(frame);
   }).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
   function open(trigger) {
     lastFocus = trigger || document.activeElement;
     if (!panel.querySelector('iframe')) {   // load the chat only when it's first opened
       const frame = document.createElement('iframe');
-      frame.src = twinSrc();
       frame.title = "Faisal's AI twin";
       frame.allow = 'clipboard-write';
       // The chat app focuses its input when it loads. Move focus back once so Escape
@@ -1932,7 +1971,13 @@ const prefersRM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       frame.addEventListener('load', function () {
         if (document.activeElement === frame && panel.classList.contains('open')) closeBtn.focus();
       }, { once: true });
-      panel.appendChild(frame);
+      // A page loaded but the chat never said it's ready: probably a server error page, so try again
+      frame.addEventListener('load', function () {
+        clearTimeout(retryTimer);
+        if (!ready) retryTimer = setTimeout(function () { if (!ready) frame.src = twinSrc(); }, 12000);
+      });
+      loadChat(frame);
+      document.getElementById('twin-frame').prepend(frame);   // before the loading message, which covers it
     }
     panel.classList.add('open');
     document.body.classList.add('twin-open');

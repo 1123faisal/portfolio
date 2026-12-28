@@ -1,6 +1,6 @@
 # ForSite — Medical Field Services Platform
 
-> **Version:** 2.2.29 &nbsp;|&nbsp; **Type:** Single-Page Application &nbsp;|&nbsp; **Industry:** Healthcare / Medical Equipment Services  
+> **Type:** Single-Page Application &nbsp;|&nbsp; **Industry:** Healthcare / Medical Equipment Services  
 > **Live Portal:** [forsite.fortecmedical.com](https://forsite.fortecmedical.com/PortalApp/#/login) &nbsp;|&nbsp; **Client:** [ForTec Medical](https://fortecmedical.com/) — Hudson, OH
 
 ---
@@ -53,7 +53,7 @@ ForSite is the enterprise operational backbone and customer-facing partner porta
 1. **Customer / Partner Portal** — Hospitals, surgery centers, and physician offices log in to self-serve their surgical case scheduling, view confirmations, manage upcoming and past cases, and access account services.
 2. **Internal Operations** — ForTec staff manage end-to-end field-service operations: scheduling, billing, inventory, work orders, HR, sales, and compliance — replacing fragmented legacy workflows in one unified workspace.
 
-The application is deployed across development, test, and production environments, with the production portal live at [forsite.fortecmedical.com](https://forsite.fortecmedical.com/PortalApp/#/login).
+The production portal is live at [forsite.fortecmedical.com](https://forsite.fortecmedical.com/PortalApp/#/login).
 
 ### Customer Portal Capabilities (User-Facing)
 - **24/7 Case Scheduling** with immediate confirmation — no phone calls required
@@ -67,81 +67,55 @@ The application is deployed across development, test, and production environment
 | Layer | Technology |
 |---|---|
 | **Framework** | Angular 21 (Standalone Components, Signals) |
-| **State Management** | NgRx 20 (Store, Effects, Selectors, DevTools) |
-| **UI Library** | Angular Material 21 + Bootstrap 5 + ng-bootstrap |
-| **Backend** | .NET REST API (JWT + MFA authentication) |
+| **State Management** | NgRx 20 (Store, Effects, Selectors) |
+| **UI Library** | Angular Material + Bootstrap |
+| **Backend** | .NET REST API |
 | **Real-time** | Microsoft SignalR (push notifications) |
-| **Styling** | SCSS — custom design token system over Bootstrap |
+| **Styling** | SCSS with a custom design token system |
 | **Testing & Component Dev** | Playwright, Storybook |
-| **Charts & Maps** | ngx-echarts, ng2-charts, Angular Google Maps |
-| **Bundler** | Angular CLI (`@angular/build:application`) |
-| **Language** | TypeScript 5 (strict mode, all strict flags enabled) |
+| **Language** | TypeScript 5 (strict mode) |
 
 ## Key Features
 
-- **Operations Management** — Case tracking, event scheduling, work orders, and order fulfillment workflows
-- **Customer & Account Management** — Full CRM-style customer profiles, notes, service agreements, and HPG customer support
-- **Billing & Accounting** — Invoice management, lockbox processing, expense certification, and accounting reconciliation
-- **HR & Employee Management** — Employee records, incident reporting, driving event tracking
-- **Inventory & Equipment** — Item catalog, damage forms, RMA processing, vehicle fleet tracking, asset availability
-- **Sales** — Sales pipeline and commission management
-- **Admin & Access Control** — Role-based access configuration via a dedicated admin panel
-- **Real-time Notifications** — SignalR-powered live updates across session
-- **i18n Ready** — `@ngx-translate/core` with structured JSON locale files
-- **Dark Mode** — Theme switching with persistent preference via localStorage
+- **Operations Management** — case tracking, event scheduling, and work order workflows
+- **Customer & Account Management** — customer profiles, notes, and service agreements
+- **Billing & Accounting** — invoicing, payment processing, and reconciliation
+- **HR & Employee Management** — employee records and reporting
+- **Inventory & Equipment** — item catalogue, asset availability, and fleet tracking
+- **Sales** — pipeline and commission management
+- **Role-aware Access** — each user sees the areas relevant to their role
+- **Real-time Notifications** — live updates across the session
+- **i18n Ready** — structured locale files for translation
+- **Dark Mode** — theme switching with a saved preference
 
 ## Architecture Highlights
 
 ### Domain-Driven Structure
-Each business domain owns its API service, request/response models, and NgRx feature store in isolation — preventing cross-domain coupling and enabling independent development.
-
-```
-src/app/
-├── api/           # ~15 domain services (auth, billing, customer, hr, …)
-├── store/         # Global NgRx root state
-├── ui/business-areas/  # 9 business domain feature modules
-└── stores.ts      # Central registry of 40+ lazy feature store slices
-```
+Each business domain owns its API service, models, and NgRx feature store in isolation — preventing cross-domain coupling and enabling independent development.
 
 ### Modern Angular Patterns
 - **Standalone components** throughout — zero NgModule usage
 - **Signal-first inputs** via `input()` / `model()` APIs
 - **Reactive/signal bridge** using `toSignal()` for Observable → Signal conversion
 - **Automatic teardown** via `takeUntilDestroyed()` — no manual lifecycle management
-- **`strictTemplates: true`** — template errors caught at compile time
+- **Strict templates** — template errors caught at compile time
 
 ### Scalable State Management
 - 40+ NgRx feature slices, each with `actions → reducer → effects → selectors`
-- Global state tracks in-flight API calls per domain (`apiInFlightArray`) for granular loading indicators
-- Centralized `DomainSharedService` wraps every HTTP call — handles spinner state, result validation, and error surfacing uniformly
+- Loading state tracked per domain for granular progress indicators
+- One shared service handles loading, validation, and error messages uniformly for every request
 
 ### Type-Safe API Layer
-- All 100+ REST endpoints defined as constants in `src/app/core/config/api.ts`
-- URL construction via `ApiBuilder.createUrl()` — no raw string concatenation
-- Standardized `ResultDto<T>` response shape across all endpoints
-
-## Development Tooling
-
-```bash
-npm start              # Dev server
-npm test               # Run tests
-npm run lint           # ESLint (explicit accessors + return types enforced)
-npm run format         # Prettier + ESLint auto-fix
-npm run stats          # Webpack bundle analyzer
-npm run build-version  # Auto-generate src/version.ts from git tag
-```
-
-- Three environment builds: `dev`, `test`, `production` with distinct API endpoints and `base-href` values
-- Bundle budgets: 10 MB warning / 13 MB error
-- Semantic versioning via git tags (`v2.x.x`) → auto-written to `src/version.ts`
+- Endpoints defined in one place, with typed URL building
+- A standard, typed response shape across the application
 
 ## My Role
 
 - Led frontend architecture for ForSite — ForTec Medical's enterprise SPA and customer-facing partner portal, serving hospitals, surgery centers, and physician offices across the USA.
-- Designed and implemented the NgRx state architecture with 40+ feature slices, domain-driven API services, and a centralised `DomainSharedService` for uniform HTTP handling.
+- Designed and implemented the NgRx state architecture with 40+ feature slices, domain-driven API services, and uniform HTTP handling.
 - Built the customer-facing portal dashboard enabling 24/7 case scheduling, real-time case management (edit, confirm, cancel), and case history — directly replacing phone-based workflows.
-- Architected the billing and accounting module front-to-back: invoice management, lockbox processing, expense certification, and accounting reconciliation.
+- Architected the billing and accounting module front-to-back.
 - Established component conventions (standalone components, Signals, SCSS design tokens) and coding standards adopted team-wide; enforced via ESLint strict rules.
-- Delivered Dark Mode, i18n infrastructure, and SignalR real-time notifications across the application.
+- Delivered Dark Mode, i18n infrastructure, and real-time notifications across the application.
 - Supported 12 surgical specialties and 30+ medical device type workflows through configurable, role-aware UI modules.
 - Used Claude Code to automate coding, code review, pull request creation, commits, and Jira ticket management for the ForSite project.
