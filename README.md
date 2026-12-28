@@ -2,7 +2,7 @@
 
 # Hi, I'm Faisal Khan 👋
 
-### Senior Full-Stack Engineer (Angular + Node.js/MEAN) · Bhopal, India 🇮🇳
+### Senior Full-Stack Engineer (Angular + Node.js/MEAN) · Noida, India 🇮🇳
 
 *I build scalable full-stack apps (Angular + Node.js/MEAN) that teams love and users depend on —*  
 *from monorepo architecture decisions to API design and pixel-perfect delivery.*
@@ -266,6 +266,6 @@ English · Hindi · Urdu
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-1123faisal.github.io/portfolio/-00d4ff?style=for-the-badge&labelColor=0d0f14)](https://1123faisal.github.io/portfolio/) &nbsp;
 [![Resume](https://img.shields.io/badge/Download_Resume-DOCX-00728f?style=for-the-badge&logo=microsoftword&logoColor=white)](https://1123faisal.github.io/portfolio/Faisal_Khan_Resume.docx)
 
-*Built with ❤️ from Bhopal, India · 2026*
+*Built with ❤️ from Noida, India · 2026*
 
 </div>
