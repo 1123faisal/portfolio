@@ -1,7 +1,7 @@
 # Nikshala — Study Abroad Guidance Platform
 
 > **Type:** Full-Stack Web Application + Mobile App &nbsp;|&nbsp; **Industry:** EdTech / Study Abroad Consultancy  
-> **Play Store:** [Nikshala Germany](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20) &nbsp;|&nbsp; **Website:** [nikshala.com](https://nikshala.com/) &nbsp;|&nbsp; **Category:** Education  
+> **Website:** [nikshala.com](https://nikshala.com/) &nbsp;|&nbsp; **Category:** Education  
 > **Developer:** Nikhilesh Dhure &nbsp;|&nbsp; **Last Updated:** March 26, 2025
 
 ---
@@ -80,7 +80,7 @@ Nikshala consolidates all of this into one guided, trackable digital platform �
 | Channel | Details |
 |---------|---------|
 | **Website** | [nikshala.com](https://nikshala.com/) — AI chatbot (Guruji) powered |
-| **Android App** | [Nikshala Germany on Play Store](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20) |
+| **Android App** | Nikshala Germany |
 | **Target Audience** | Indian students pursuing Bachelor's / Master's abroad |
 | **Primary Market** | Germany (flagship), Australia, and other study destinations |
 

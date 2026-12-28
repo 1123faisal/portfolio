@@ -1,4 +1,4 @@
-[**Health Safe Today**](https://www.healthsafetoday.com/)
+**Health Safe Today**
 
 **Description:**
 

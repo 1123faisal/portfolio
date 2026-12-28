@@ -62,6 +62,11 @@ test('no page mentions a notice period', () => {
   for (const page of pages) assert.doesNotMatch(read(page), /notice period/i, page);
 });
 
+test('no page links to a site or app that no longer exists', () => {
+  const gone = /healthsafetoday\.com|play\.google\.com\/store\/apps\/details\?id=branded\.m50f2798b62f74124bf6ebe4f53bd3cb6/;
+  for (const file of [...pages, 'README.md']) assert.doesNotMatch(read(file), gone, file);
+});
+
 test('there is a 404 page, and its links work from any address', () => {
   // GitHub shows this page at the address that was not found, so relative links would break
   for (const [, link] of markup(read('404.html')).matchAll(/\shref="([^"]+)"/g)) {

@@ -172,7 +172,7 @@
 
 `Node.js` `Express` `MongoDB` `REST API` `Angular` `Mobile-first` · 🩺 *Interoperable health platform · India-wide*
 
-[→ Live Site](https://www.healthsafetoday.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/health-safe-today.html)
+[→ Case Study](https://1123faisal.github.io/portfolio/projects/health-safe-today.html)
 
 ---
 
@@ -208,7 +208,7 @@
 
 `Angular` `TypeScript` `Node.js` `Express.js` `MongoDB` `AI Chatbot` `Mobile App` `EdTech` · 🎓 *Germany/Australia focus · Android app*
 
-[→ Website](https://nikshala.com/) · [→ Play Store](https://play.google.com/store/apps/details?id=branded.m50f2798b62f74124bf6ebe4f53bd3cb6.nikshala20) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/nikshala.html)
+[→ Website](https://nikshala.com/) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/nikshala.html)
 
 ---
 
