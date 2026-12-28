@@ -165,7 +165,7 @@ A fully standalone, `ng-packagr`-packaged drag-and-drop file input component wit
 | Orphan Images | `/bulk-photo-upload/orphan-images` |
 | Photo Library | `/bulk-photo-upload/library` |
 | Guest Access | `/guest/:token` |
-| CRM *(scaffolded)* | `/crm` |
+| CRM | `/crm` |
 | Surgical Strike *(scaffolded)* | `/surgical-strike` |
 | Trip Ticket *(scaffolded)* | `/trip-ticket` |
-| Payroll Report *(scaffolded)* | `/payroll-report` |
+| Payroll Report | `/payroll-report` |

@@ -72,7 +72,7 @@ The application is deployed across development, test, and production environment
 | **Backend** | .NET REST API (JWT + MFA authentication) |
 | **Real-time** | Microsoft SignalR (push notifications) |
 | **Styling** | SCSS — custom design token system over Bootstrap |
-| **Testing** | Jasmine / Karma |
+| **Testing & Component Dev** | Playwright, Storybook |
 | **Charts & Maps** | ngx-echarts, ng2-charts, Angular Google Maps |
 | **Bundler** | Angular CLI (`@angular/build:application`) |
 | **Language** | TypeScript 5 (strict mode, all strict flags enabled) |
@@ -124,7 +124,7 @@ src/app/
 
 ```bash
 npm start              # Dev server
-npm test               # Unit tests (Jasmine/Karma)
+npm test               # Run tests
 npm run lint           # ESLint (explicit accessors + return types enforced)
 npm run format         # Prettier + ESLint auto-fix
 npm run stats          # Webpack bundle analyzer

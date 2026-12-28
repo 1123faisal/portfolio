@@ -152,7 +152,7 @@
 ### 🏥 ForSite — ForTec Medical
 > Large-scale Angular 21 SPA for a US surgical technology provider mobilising 1,350+ devices across 12 surgical specialties. Dual portals for internal ops (scheduling, billing, inventory, HR, sales) and customer-facing partner scheduling. Architected 40+ NgRx feature slices, Signal-first standalone components, SignalR real-time notifications, domain-driven API layer, dark mode, and i18n — all under strict TypeScript 5 with zero NgModules.
 
-`Angular 21` `NgRx 20` `Signals` `SignalR` `TypeScript 5` `NX` `.NET API` `Storybook` `Cypress` · 🏥 *1,350+ devices · 12 specialties · 35+ years · v2.2.29*
+`Angular 21` `NgRx 20` `Signals` `SignalR` `TypeScript 5` `NX` `.NET API` `Storybook` `Playwright` · 🏥 *1,350+ devices · 12 specialties · 35+ years · v2.2.29*
 
 [→ Live Portal](https://forsite.fortecmedical.com/PortalApp/#/login) · [→ Case Study](https://1123faisal.github.io/portfolio/projects/forsite.html)
 

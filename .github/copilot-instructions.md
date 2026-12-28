@@ -13,7 +13,6 @@ Hosted on GitHub Pages at `https://1123faisal.github.io/portfolio/`.
 | `Faisal_Khan_Resume.pdf` | Same resume in PDF, linked in the top menu |
 | `passport-img.jfif` | Profile photo asset |
 | `og-image.jpg` | 1200x630 social preview image (Open Graph / Twitter) |
-| `linkedin-Profile.pdf` | LinkedIn profile export |
 | `_src/projects/*.md` | Long-form case studies (source text). Not published: GitHub Pages skips folders that start with `_`. |
 | `projects/*.html` | Rendered case study pages linked from the project cards. Regenerate them after editing the matching `.md` file with `node scripts/build-projects.js`. |
 | `scripts/build-projects.js` | Markdown-to-HTML converter for the `_src/projects/*.md` case studies (run from the repo root) |
