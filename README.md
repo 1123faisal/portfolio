@@ -43,7 +43,7 @@
 
 **⚡ Angular & Core — Primary Expertise**
 
-![Angular](https://img.shields.io/badge/Angular_17–19-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_17–21-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![RxJS](https://img.shields.io/badge/RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![NgRx](https://img.shields.io/badge/NgRx-BA2BD2?style=flat-square&logo=redux&logoColor=white)
@@ -128,7 +128,6 @@
 
 ![React](https://img.shields.io/badge/React_(working_knowledge)-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![SvelteKit](https://img.shields.io/badge/SvelteKit_(working_knowledge)-FF3E00?style=flat-square&logo=svelte&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **🧱 Backend**
 

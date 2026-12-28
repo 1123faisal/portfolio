@@ -88,3 +88,11 @@ test('only courses with a certificate are listed as certifications', () => {
   assert.deepStrictEqual([...html.matchAll(/"EducationalOccupationalCredential", "name": "([^"]+)"/g)].map(m => m[1]), earned);
   assert.ok(read('README.md').includes(earned.join(' · ')), 'README.md lists different certifications');
 });
+
+test('the Angular range reaches the version used on ForSite, and Flutter is not listed as a skill', () => {
+  for (const file of ['index.html', 'README.md']) {
+    const text = read(file);
+    assert.match(text, /Angular[ _]17–21/, `${file} has an old Angular range`);
+    assert.doesNotMatch(text, /Flutter/, `${file} still lists Flutter`);
+  }
+});
