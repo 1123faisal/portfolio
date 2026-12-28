@@ -235,7 +235,7 @@ Sagar Institute of Science & Technology, Bhopal · 2019
 
 ## 📜 Certifications
 
-Angular · Node.js · React.js · Go · LLM Engineer · htmx · Micro Frontends with React · GenAI · Flutter · SvelteKit
+Node.js · React.js · Go · LLM Engineer · htmx · Micro Frontends with React · GenAI
 
 ## 🌐 Languages
 

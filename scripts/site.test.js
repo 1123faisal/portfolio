@@ -79,3 +79,12 @@ test('the services section links to each Upwork service', () => {
   const ids = [...section.matchAll(/href="https:\/\/www\.upwork\.com\/services\/product\/[a-z0-9-]+-(\d+)"/g)].map(m => m[1]);
   assert.deepStrictEqual(ids, ['2137576027554873004', '2137591880614779067', '2137592626511013553']);
 });
+
+test('only courses with a certificate are listed as certifications', () => {
+  const earned = ['Node.js', 'React.js', 'Go', 'LLM Engineer', 'htmx', 'Micro Frontends with React', 'GenAI'];
+  const html = read('index.html');
+  const pills = html.split('<span class="cat-title">Certifications</span>')[1].split('</section>')[0];
+  assert.deepStrictEqual([...pills.matchAll(/<span class="pill">([^<]+)<\/span>/g)].map(m => m[1]), earned);
+  assert.deepStrictEqual([...html.matchAll(/"EducationalOccupationalCredential", "name": "([^"]+)"/g)].map(m => m[1]), earned);
+  assert.ok(read('README.md').includes(earned.join(' · ')), 'README.md lists different certifications');
+});
