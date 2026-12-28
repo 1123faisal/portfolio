@@ -44,6 +44,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <script>
+    // Sections fade in as you scroll. If any script on the page fails, show them all instead.
+    document.documentElement.classList.add('reveal-on');
+    window.addEventListener('error', function () { document.documentElement.classList.remove('reveal-on'); });
+  </script>
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
   {
@@ -53,9 +58,8 @@
     "jobTitle": "Senior Full-Stack Engineer (Angular + Node.js/MEAN)",
     "description": "Senior Full-Stack Engineer (Angular + Node.js/MEAN) with 7+ years building scalable web applications, NX monorepos, and component design ecosystems.",
     "url": "https://1123faisal.github.io/portfolio/",
-    "image": "https://1123faisal.github.io/portfolio/passport-img.jfif",
+    "image": "https://1123faisal.github.io/portfolio/faisal-khan.jpg",
     "email": "mailto:faisalsistec@gmail.com",
-    "telephone": "+919340430696",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Bhopal",
@@ -233,8 +237,9 @@
     /* ═══════════════════════════════════════════════════
        REVEAL
     ═══════════════════════════════════════════════════ */
-    .reveal { opacity:0; transform:translateY(28px); transition:opacity .65s ease,transform .65s ease; }
-    .reveal.visible { opacity:1; transform:none; }
+    /* Only hidden while the scripts work (see the "reveal-on" script in the head) */
+    .reveal { transition:opacity .65s ease,transform .65s ease; }
+    .reveal-on .reveal:not(.visible) { opacity:0; transform:translateY(28px); }
     .d1 { transition-delay:.10s; }
     .d2 { transition-delay:.20s; }
     .d3 { transition-delay:.30s; }
@@ -768,7 +773,6 @@
 <!-- NOSCRIPT: ensure all content visible without JS -->
 <noscript>
   <style>
-    .reveal { opacity:1 !important; transform:none !important; }
     #bg-canvas { display:none !important; }
     .hero-scroll { display:none !important; }
     .tw-cursor { display:none; }
@@ -867,7 +871,7 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
             View My Work
           </a>
-          <a href="Faisal_Khan_Resume.docx" download class="btn-s">
+          <a href="Faisal_Khan_Resume.pdf" download class="btn-s">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
             Download Resume
           </a>
@@ -894,7 +898,7 @@
       <div class="hero-photo-wrap">
         <div class="hero-ring">
           <div class="hero-ring-in">
-            <img src="passport-img.jfif" alt="Faisal Khan" width="800" height="800" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
+            <img src="faisal-khan.jpg" alt="Faisal Khan" width="800" height="800" decoding="async" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" />
             <span class="hero-initials" style="display:none;">FK</span>
           </div>
         </div>

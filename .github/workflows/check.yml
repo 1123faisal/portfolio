@@ -1,0 +1,24 @@
+name: Check site
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check links, ids, structured data and sitemap
+        run: node --test scripts/site.test.js
+      - name: Check the case study pages match their Markdown
+        run: |
+          node scripts/build-projects.js
+          git diff --exit-code -- projects || { echo "Run node scripts/build-projects.js and commit the result."; exit 1; }
