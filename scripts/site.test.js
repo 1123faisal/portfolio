@@ -73,3 +73,9 @@ test('there is a 404 page, and its links work from any address', () => {
     assert.match(link, /^(\/portfolio\/|https:|mailto:)/);
   }
 });
+
+test('the services section links to each Upwork service', () => {
+  const section = read('index.html').match(/<section id="services"[\s\S]*?<\/section>/)?.[0] ?? '';
+  const ids = [...section.matchAll(/href="https:\/\/www\.upwork\.com\/services\/product\/[a-z0-9-]+-(\d+)"/g)].map(m => m[1]);
+  assert.deepStrictEqual(ids, ['2137576027554873004', '2137591880614779067', '2137592626511013553']);
+});

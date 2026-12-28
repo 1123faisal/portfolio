@@ -467,8 +467,8 @@
     /* ═══════════════════════════════════════════════════
        PROJECTS
     ═══════════════════════════════════════════════════ */
-    #projects { background:var(--bg-2); position:relative; }
-    #projects::before {
+    #projects, #services { background:var(--bg-2); position:relative; }
+    #projects::before, #services::before {
       content:''; position:absolute; top:0; left:0; right:0; height:1px;
       background:linear-gradient(90deg,transparent,var(--border-a),transparent);
     }
@@ -513,6 +513,8 @@
       padding:7px 13px; border:1px solid var(--border); border-radius:8px; transition:var(--t);
     }
     .proj-lnk:hover { color:var(--accent); border-color:var(--border-a); background:var(--accent-glow); }
+
+    .svc-grid { grid-template-columns:repeat(3,1fr); }
 
     /* ═══════════════════════════════════════════════════
        EXPERIENCE
@@ -610,6 +612,7 @@
       .hero-tag { margin:0 auto 34px; }
       .about-grid  { grid-template-columns:1fr; gap:36px; }
       .proj-grid   { grid-template-columns:1fr; }
+      .svc-grid    { grid-template-columns:1fr; }
       .contact-grid{ grid-template-columns:1fr; gap:36px; }
       .nav-links   { display:none; }
       .nav-burger  { display:flex; }
@@ -804,6 +807,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="Faisal_Khan_Resume.pdf" download class="nav-cta">↓ Resume</a></li>
       </ul>
@@ -830,6 +834,7 @@
   <a href="#skills" aria-label="Skills">Skills</a>
   <a href="#projects" aria-label="Projects">Projects</a>
   <a href="#experience" aria-label="Experience">Experience</a>
+  <a href="#services" aria-label="Services">Services</a>
   <a href="#contact" aria-label="Contact">Contact</a>
   <a href="Faisal_Khan_Resume.pdf" download aria-label="Download Resume" style="color:var(--accent);margin-top:6px;">↓ Resume</a>
 </nav>
@@ -1496,12 +1501,84 @@
 </section>
 
 <!-- ══════════════════════════════════════════════════════
+     SERVICES
+     Prices and limits must match the Upwork listings.
+══════════════════════════════════════════════════════ -->
+<section id="services" class="section" aria-labelledby="services-h">
+  <div class="container">
+    <header class="sec-hd reveal">
+      <span class="sec-label">🧰 05 — Services</span>
+      <h2 id="services-h" class="sec-title">Work You Can <span class="hl">Hire Me For</span></h2>
+      <p class="sec-sub">Fixed-price Angular work, ordered through Upwork. Please message me before ordering, so I can confirm your app fits.</p>
+    </header>
+
+    <div class="proj-grid svc-grid">
+
+      <article class="proj-card reveal d1">
+        <div class="proj-card-top">
+          <div class="proj-ico" aria-hidden="true">🩺</div>
+          <span class="proj-ctx">$400 · 10 days</span>
+        </div>
+        <h3 class="proj-name">Angular Health Check</h3>
+        <p class="proj-desc">Find out what is outdated in your Angular app, what will break when you upgrade, and what it will cost to fix. You get a written report, an upgrade plan and a 45-minute call.</p>
+        <div class="proj-impact">
+          <span class="impact-txt">Includes a fixed upgrade quote</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://www.upwork.com/services/product/development-it-an-angular-health-check-with-an-upgrade-plan-and-fixed-quote-2137576027554873004" target="_blank" rel="noopener" class="proj-lnk" aria-label="View Angular Health Check on Upwork">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            View on Upwork
+          </a>
+        </div>
+      </article>
+
+      <article class="proj-card reveal d2">
+        <div class="proj-card-top">
+          <div class="proj-ico" aria-hidden="true">⬆️</div>
+          <span class="proj-ctx">$2,000 · 45 days</span>
+        </div>
+        <h3 class="proj-name">Angular Upgrade</h3>
+        <p class="proj-desc">Move your app up to 2 major versions, one at a time on a separate branch, so your team can keep shipping. I test your key user flows after each step. Covers 1 app with up to 30 screens.</p>
+        <div class="proj-impact">
+          <span class="impact-txt">2 weeks of upgrade fixes included</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://www.upwork.com/services/product/development-it-an-angular-upgrade-of-up-to-2-major-versions-tested-and-documented-2137591880614779067" target="_blank" rel="noopener" class="proj-lnk" aria-label="View Angular Upgrade on Upwork">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            View on Upwork
+          </a>
+        </div>
+      </article>
+
+      <article class="proj-card reveal d3">
+        <div class="proj-card-top">
+          <div class="proj-ico" aria-hidden="true">⚡</div>
+          <span class="proj-ctx">$300 · 10 days</span>
+        </div>
+        <h3 class="proj-name">Angular Speed &amp; Bug Fixes</h3>
+        <p class="proj-desc">Get up to 3 bugs fixed, or 1 slow page made faster. I find the cause, fix it on a separate branch, and send a short note on what was wrong and what changed.</p>
+        <div class="proj-impact">
+          <span class="impact-txt">Before-and-after measurements for speed work</span>
+        </div>
+        <div class="proj-links">
+          <a href="https://www.upwork.com/services/product/development-it-up-to-3-angular-web-app-bugs-fixed-or-1-slow-page-made-faster-2137592626511013553" target="_blank" rel="noopener" class="proj-lnk" aria-label="View Angular Speed &amp; Bug Fixes on Upwork">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            View on Upwork
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
      CONTACT
 ══════════════════════════════════════════════════════ -->
 <section id="contact" class="section" aria-labelledby="contact-h">
   <div class="container">
     <header class="sec-hd reveal">
-      <span class="sec-label">📬 05 — Get In Touch</span>
+      <span class="sec-label">📬 06 — Get In Touch</span>
       <h2 id="contact-h" class="sec-title">Let's <span class="hl">Work Together</span></h2>
     </header>
     <div class="contact-grid">
