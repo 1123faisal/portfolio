@@ -241,10 +241,6 @@ Angular · Node.js · React.js · Go · LLM Engineer · htmx · Micro Frontends 
 
 English · Hindi · Urdu
 
-## ⏳ Notice Period
-
-2 months
-
 ## 💼 Work Experience
 
 | Period | Company | Role |

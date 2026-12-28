@@ -58,6 +58,10 @@ test('sitemap lists every page once, except the 404 page', () => {
   assert.deepStrictEqual(listed.sort(), pages.filter(p => p !== '404.html').sort());
 });
 
+test('no page mentions a notice period', () => {
+  for (const page of pages) assert.doesNotMatch(read(page), /notice period/i, page);
+});
+
 test('there is a 404 page, and its links work from any address', () => {
   // GitHub shows this page at the address that was not found, so relative links would break
   for (const [, link] of markup(read('404.html')).matchAll(/\shref="([^"]+)"/g)) {
